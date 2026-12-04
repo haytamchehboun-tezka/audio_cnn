@@ -36,4 +36,4 @@ set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==top_axi_smc
 # IP: bd/top/ip/top_system_ila_0_1/top_system_ila_0_1.xci
 set_property KEEP_HIERARCHY SOFT [get_cells -hier -filter {REF_NAME==top_system_ila_0_1 || ORIG_REF_NAME==top_system_ila_0_1} -quiet] -quiet
 
-# XDC: d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/top_ooc.xdc
+# XDC: d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/top_ooc.xdc

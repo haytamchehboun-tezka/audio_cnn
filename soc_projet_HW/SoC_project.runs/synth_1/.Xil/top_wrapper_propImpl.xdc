@@ -1,4 +1,4 @@
-set_property SRC_FILE_INFO {cfile:D:/soc_projet_blaise/SoC_project.srcs/constrs_1/imports/new/constraints.xdc rfile:../../../SoC_project.srcs/constrs_1/imports/new/constraints.xdc id:1} [current_design]
+set_property SRC_FILE_INFO {cfile:D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.srcs/constrs_1/imports/new/constraints.xdc rfile:../../../SoC_project.srcs/constrs_1/imports/new/constraints.xdc id:1} [current_design]
 set_property src_info {type:XDC file:1 line:11 export:INPUT save:INPUT read:READ} [current_design]
 set_clock_groups -asynchronous -group [get_clocks clk_fpga_0] -group [get_clocks clk_fpga_1]
 set_property src_info {type:XDC file:1 line:14 export:INPUT save:INPUT read:READ} [current_design]

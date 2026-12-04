@@ -2,10 +2,10 @@
 -- Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
--- Date        : Fri Nov 20 09:26:59 2026
+-- Date        : Fri Nov 27 10:41:12 2026
 -- Host        : DESKTOP-825BANH running 64-bit major release  (build 9200)
 -- Command     : write_vhdl -force -mode funcsim
---               d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/ip/top_AXI_I2S_0_0/top_AXI_I2S_0_0_sim_netlist.vhdl
+--               d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/ip/top_AXI_I2S_0_0/top_AXI_I2S_0_0_sim_netlist.vhdl
 -- Design      : top_AXI_I2S_0_0
 -- Purpose     : This VHDL netlist is a functional simulation representation of the design and should not be modified or
 --               synthesized. This netlist cannot be used for SDF annotated simulation.
@@ -4880,26 +4880,29 @@ entity top_AXI_I2S_0_0_i2s_transceiver is
 end top_AXI_I2S_0_0_i2s_transceiver;
 
 architecture STRUCTURE of top_AXI_I2S_0_0_i2s_transceiver is
-  signal bclk_div : STD_LOGIC_VECTOR ( 1 to 1 );
-  signal \bclk_div[0]_i_1_n_0\ : STD_LOGIC;
+  signal bclk_div : STD_LOGIC_VECTOR ( 3 downto 0 );
   signal \bclk_div_reg_n_0_[0]\ : STD_LOGIC;
   signal \bclk_div_reg_n_0_[1]\ : STD_LOGIC;
+  signal \bclk_div_reg_n_0_[2]\ : STD_LOGIC;
+  signal \bclk_div_reg_n_0_[3]\ : STD_LOGIC;
+  signal bclk_falling : STD_LOGIC;
   signal bclk_falling_i_1_n_0 : STD_LOGIC;
   signal bclk_falling_reg_n_0 : STD_LOGIC;
   signal \^bclk_out\ : STD_LOGIC;
   signal bclk_reg_i_2_n_0 : STD_LOGIC;
   signal bclk_rising : STD_LOGIC;
-  signal bclk_rising_i_1_n_0 : STD_LOGIC;
-  signal bit_counter : STD_LOGIC_VECTOR ( 5 downto 0 );
+  signal bit_counter : STD_LOGIC_VECTOR ( 4 downto 0 );
+  signal \bit_counter[0]_i_1_n_0\ : STD_LOGIC;
+  signal \bit_counter[1]_i_1_n_0\ : STD_LOGIC;
+  signal \bit_counter[2]_i_1_n_0\ : STD_LOGIC;
+  signal \bit_counter[3]_i_1_n_0\ : STD_LOGIC;
+  signal \bit_counter[4]_i_1_n_0\ : STD_LOGIC;
   signal \bit_counter[5]_i_1_n_0\ : STD_LOGIC;
+  signal \bit_counter[5]_i_2_n_0\ : STD_LOGIC;
   signal \^bit_counter_reg[1]_0\ : STD_LOGIC;
   signal \^bit_counter_reg[5]_0\ : STD_LOGIC_VECTOR ( 0 to 0 );
-  signal \bit_counter_reg_n_0_[0]\ : STD_LOGIC;
-  signal \bit_counter_reg_n_0_[1]\ : STD_LOGIC;
-  signal \bit_counter_reg_n_0_[2]\ : STD_LOGIC;
-  signal \bit_counter_reg_n_0_[3]\ : STD_LOGIC;
-  signal \bit_counter_reg_n_0_[4]\ : STD_LOGIC;
   signal data_valid_i_1_n_0 : STD_LOGIC;
+  signal data_valid_i_2_n_0 : STD_LOGIC;
   signal load_next_i_2_n_0 : STD_LOGIC;
   signal \^lrclk_out\ : STD_LOGIC;
   signal lrclk_reg_i_1_n_0 : STD_LOGIC;
@@ -4907,7 +4910,6 @@ architecture STRUCTURE of top_AXI_I2S_0_0_i2s_transceiver is
   signal p_0_in : STD_LOGIC;
   signal p_1_in : STD_LOGIC_VECTOR ( 23 downto 0 );
   signal \rx_left_int[23]_i_1_n_0\ : STD_LOGIC;
-  signal \rx_left_int[23]_i_2_n_0\ : STD_LOGIC;
   signal rx_right_int : STD_LOGIC_VECTOR ( 0 to 0 );
   signal rx_shift : STD_LOGIC_VECTOR ( 0 to 0 );
   signal \sdata_rx_sync_reg_n_0_[0]\ : STD_LOGIC;
@@ -4963,17 +4965,17 @@ architecture STRUCTURE of top_AXI_I2S_0_0_i2s_transceiver is
   signal \tx_shift_reg_n_0_[8]\ : STD_LOGIC;
   signal \tx_shift_reg_n_0_[9]\ : STD_LOGIC;
   attribute SOFT_HLUTNM : string;
-  attribute SOFT_HLUTNM of \bclk_div[1]_i_1\ : label is "soft_lutpair7";
-  attribute SOFT_HLUTNM of bclk_reg_i_2 : label is "soft_lutpair7";
+  attribute SOFT_HLUTNM of \bclk_div[0]_i_1\ : label is "soft_lutpair8";
+  attribute SOFT_HLUTNM of \bclk_div[1]_i_1\ : label is "soft_lutpair8";
+  attribute SOFT_HLUTNM of \bclk_div[2]_i_1\ : label is "soft_lutpair4";
+  attribute SOFT_HLUTNM of \bclk_div[3]_i_1\ : label is "soft_lutpair5";
+  attribute SOFT_HLUTNM of bclk_reg_i_2 : label is "soft_lutpair4";
   attribute SOFT_HLUTNM of bclk_rising_i_1 : label is "soft_lutpair5";
-  attribute SOFT_HLUTNM of \bit_counter[0]_i_1\ : label is "soft_lutpair8";
-  attribute SOFT_HLUTNM of \bit_counter[1]_i_1\ : label is "soft_lutpair8";
-  attribute SOFT_HLUTNM of \bit_counter[2]_i_1\ : label is "soft_lutpair6";
-  attribute SOFT_HLUTNM of \bit_counter[3]_i_1\ : label is "soft_lutpair4";
+  attribute SOFT_HLUTNM of \bit_counter[1]_i_1\ : label is "soft_lutpair7";
+  attribute SOFT_HLUTNM of \bit_counter[2]_i_1\ : label is "soft_lutpair7";
+  attribute SOFT_HLUTNM of \bit_counter[3]_i_1\ : label is "soft_lutpair6";
   attribute SOFT_HLUTNM of \bit_counter[4]_i_1\ : label is "soft_lutpair3";
-  attribute SOFT_HLUTNM of load_next_i_2 : label is "soft_lutpair6";
-  attribute SOFT_HLUTNM of lrclk_reg_i_1 : label is "soft_lutpair5";
-  attribute SOFT_HLUTNM of \rx_left_int[23]_i_2\ : label is "soft_lutpair4";
+  attribute SOFT_HLUTNM of data_valid_i_2 : label is "soft_lutpair6";
   attribute SOFT_HLUTNM of \tx_shift[23]_i_3\ : label is "soft_lutpair3";
 begin
   bclk_out <= \^bclk_out\;
@@ -4987,16 +4989,38 @@ begin
     )
         port map (
       I0 => \bclk_div_reg_n_0_[0]\,
-      O => \bclk_div[0]_i_1_n_0\
+      O => bclk_div(0)
     );
 \bclk_div[1]_i_1\: unisim.vcomponents.LUT2
     generic map(
       INIT => X"6"
     )
         port map (
+      I0 => \bclk_div_reg_n_0_[1]\,
+      I1 => \bclk_div_reg_n_0_[0]\,
+      O => bclk_div(1)
+    );
+\bclk_div[2]_i_1\: unisim.vcomponents.LUT4
+    generic map(
+      INIT => X"3F40"
+    )
+        port map (
+      I0 => \bclk_div_reg_n_0_[3]\,
+      I1 => \bclk_div_reg_n_0_[1]\,
+      I2 => \bclk_div_reg_n_0_[0]\,
+      I3 => \bclk_div_reg_n_0_[2]\,
+      O => bclk_div(2)
+    );
+\bclk_div[3]_i_1\: unisim.vcomponents.LUT4
+    generic map(
+      INIT => X"7780"
+    )
+        port map (
       I0 => \bclk_div_reg_n_0_[0]\,
       I1 => \bclk_div_reg_n_0_[1]\,
-      O => bclk_div(1)
+      I2 => \bclk_div_reg_n_0_[2]\,
+      I3 => \bclk_div_reg_n_0_[3]\,
+      O => bclk_div(3)
     );
 \bclk_div_reg[0]\: unisim.vcomponents.FDRE
     generic map(
@@ -5005,7 +5029,7 @@ begin
         port map (
       C => mclk,
       CE => '1',
-      D => \bclk_div[0]_i_1_n_0\,
+      D => bclk_div(0),
       Q => \bclk_div_reg_n_0_[0]\,
       R => SR(0)
     );
@@ -5020,14 +5044,38 @@ begin
       Q => \bclk_div_reg_n_0_[1]\,
       R => SR(0)
     );
-bclk_falling_i_1: unisim.vcomponents.LUT3
+\bclk_div_reg[2]\: unisim.vcomponents.FDRE
     generic map(
-      INIT => X"80"
+      INIT => '0'
     )
         port map (
-      I0 => \out\(0),
+      C => mclk,
+      CE => '1',
+      D => bclk_div(2),
+      Q => \bclk_div_reg_n_0_[2]\,
+      R => SR(0)
+    );
+\bclk_div_reg[3]\: unisim.vcomponents.FDRE
+    generic map(
+      INIT => '0'
+    )
+        port map (
+      C => mclk,
+      CE => '1',
+      D => bclk_div(3),
+      Q => \bclk_div_reg_n_0_[3]\,
+      R => SR(0)
+    );
+bclk_falling_i_1: unisim.vcomponents.LUT5
+    generic map(
+      INIT => X"00800000"
+    )
+        port map (
+      I0 => \bclk_div_reg_n_0_[3]\,
       I1 => \bclk_div_reg_n_0_[1]\,
       I2 => \bclk_div_reg_n_0_[0]\,
+      I3 => \bclk_div_reg_n_0_[2]\,
+      I4 => \out\(0),
       O => bclk_falling_i_1_n_0
     );
 bclk_falling_reg: unisim.vcomponents.FDRE
@@ -5041,14 +5089,16 @@ bclk_falling_reg: unisim.vcomponents.FDRE
       Q => bclk_falling_reg_n_0,
       R => '0'
     );
-bclk_reg_i_2: unisim.vcomponents.LUT3
+bclk_reg_i_2: unisim.vcomponents.LUT5
     generic map(
-      INIT => X"74"
+      INIT => X"FF7F0010"
     )
         port map (
-      I0 => \bclk_div_reg_n_0_[1]\,
-      I1 => \bclk_div_reg_n_0_[0]\,
-      I2 => \^bclk_out\,
+      I0 => \bclk_div_reg_n_0_[3]\,
+      I1 => \bclk_div_reg_n_0_[1]\,
+      I2 => \bclk_div_reg_n_0_[0]\,
+      I3 => \bclk_div_reg_n_0_[2]\,
+      I4 => \^bclk_out\,
       O => bclk_reg_i_2_n_0
     );
 bclk_reg_reg: unisim.vcomponents.FDRE
@@ -5062,14 +5112,16 @@ bclk_reg_reg: unisim.vcomponents.FDRE
       Q => \^bclk_out\,
       R => SR(0)
     );
-bclk_rising_i_1: unisim.vcomponents.LUT2
+bclk_rising_i_1: unisim.vcomponents.LUT4
     generic map(
-      INIT => X"2"
+      INIT => X"0004"
     )
         port map (
-      I0 => \bclk_div_reg_n_0_[0]\,
-      I1 => \bclk_div_reg_n_0_[1]\,
-      O => bclk_rising_i_1_n_0
+      I0 => \bclk_div_reg_n_0_[1]\,
+      I1 => \bclk_div_reg_n_0_[0]\,
+      I2 => \bclk_div_reg_n_0_[3]\,
+      I3 => \bclk_div_reg_n_0_[2]\,
+      O => bclk_falling
     );
 bclk_rising_reg: unisim.vcomponents.FDRE
     generic map(
@@ -5078,7 +5130,7 @@ bclk_rising_reg: unisim.vcomponents.FDRE
         port map (
       C => mclk,
       CE => '1',
-      D => bclk_rising_i_1_n_0,
+      D => bclk_falling,
       Q => bclk_rising,
       R => SR(0)
     );
@@ -5087,72 +5139,74 @@ bclk_rising_reg: unisim.vcomponents.FDRE
       INIT => X"1"
     )
         port map (
-      I0 => \bit_counter_reg_n_0_[0]\,
-      O => bit_counter(0)
+      I0 => bit_counter(0),
+      O => \bit_counter[0]_i_1_n_0\
     );
 \bit_counter[1]_i_1\: unisim.vcomponents.LUT2
     generic map(
       INIT => X"6"
     )
         port map (
-      I0 => \bit_counter_reg_n_0_[1]\,
-      I1 => \bit_counter_reg_n_0_[0]\,
-      O => bit_counter(1)
+      I0 => bit_counter(1),
+      I1 => bit_counter(0),
+      O => \bit_counter[1]_i_1_n_0\
     );
 \bit_counter[2]_i_1\: unisim.vcomponents.LUT3
     generic map(
-      INIT => X"6A"
+      INIT => X"78"
     )
         port map (
-      I0 => \bit_counter_reg_n_0_[2]\,
-      I1 => \bit_counter_reg_n_0_[0]\,
-      I2 => \bit_counter_reg_n_0_[1]\,
-      O => bit_counter(2)
+      I0 => bit_counter(1),
+      I1 => bit_counter(0),
+      I2 => bit_counter(2),
+      O => \bit_counter[2]_i_1_n_0\
     );
 \bit_counter[3]_i_1\: unisim.vcomponents.LUT4
     generic map(
-      INIT => X"6AAA"
+      INIT => X"7F80"
     )
         port map (
-      I0 => \bit_counter_reg_n_0_[3]\,
-      I1 => \bit_counter_reg_n_0_[1]\,
-      I2 => \bit_counter_reg_n_0_[0]\,
-      I3 => \bit_counter_reg_n_0_[2]\,
-      O => bit_counter(3)
+      I0 => bit_counter(2),
+      I1 => bit_counter(0),
+      I2 => bit_counter(1),
+      I3 => bit_counter(3),
+      O => \bit_counter[3]_i_1_n_0\
     );
 \bit_counter[4]_i_1\: unisim.vcomponents.LUT5
     generic map(
-      INIT => X"6AAAAAAA"
+      INIT => X"7FFF8000"
     )
         port map (
-      I0 => \bit_counter_reg_n_0_[4]\,
-      I1 => \bit_counter_reg_n_0_[3]\,
-      I2 => \bit_counter_reg_n_0_[2]\,
-      I3 => \bit_counter_reg_n_0_[0]\,
-      I4 => \bit_counter_reg_n_0_[1]\,
-      O => bit_counter(4)
+      I0 => bit_counter(3),
+      I1 => bit_counter(1),
+      I2 => bit_counter(0),
+      I3 => bit_counter(2),
+      I4 => bit_counter(4),
+      O => \bit_counter[4]_i_1_n_0\
     );
-\bit_counter[5]_i_1\: unisim.vcomponents.LUT2
+\bit_counter[5]_i_1\: unisim.vcomponents.LUT4
     generic map(
-      INIT => X"8"
+      INIT => X"4000"
     )
         port map (
-      I0 => \bclk_div_reg_n_0_[0]\,
-      I1 => \bclk_div_reg_n_0_[1]\,
+      I0 => \bclk_div_reg_n_0_[2]\,
+      I1 => \bclk_div_reg_n_0_[0]\,
+      I2 => \bclk_div_reg_n_0_[1]\,
+      I3 => \bclk_div_reg_n_0_[3]\,
       O => \bit_counter[5]_i_1_n_0\
     );
 \bit_counter[5]_i_2\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"6AAAAAAAAAAAAAAA"
+      INIT => X"7FFFFFFF80000000"
     )
         port map (
-      I0 => \^bit_counter_reg[5]_0\(0),
-      I1 => \bit_counter_reg_n_0_[2]\,
-      I2 => \bit_counter_reg_n_0_[0]\,
-      I3 => \bit_counter_reg_n_0_[1]\,
-      I4 => \bit_counter_reg_n_0_[4]\,
-      I5 => \bit_counter_reg_n_0_[3]\,
-      O => bit_counter(5)
+      I0 => bit_counter(3),
+      I1 => bit_counter(4),
+      I2 => bit_counter(1),
+      I3 => bit_counter(0),
+      I4 => bit_counter(2),
+      I5 => \^bit_counter_reg[5]_0\(0),
+      O => \bit_counter[5]_i_2_n_0\
     );
 \bit_counter_reg[0]\: unisim.vcomponents.FDRE
     generic map(
@@ -5161,8 +5215,8 @@ bclk_rising_reg: unisim.vcomponents.FDRE
         port map (
       C => mclk,
       CE => \bit_counter[5]_i_1_n_0\,
-      D => bit_counter(0),
-      Q => \bit_counter_reg_n_0_[0]\,
+      D => \bit_counter[0]_i_1_n_0\,
+      Q => bit_counter(0),
       R => SR(0)
     );
 \bit_counter_reg[1]\: unisim.vcomponents.FDRE
@@ -5172,8 +5226,8 @@ bclk_rising_reg: unisim.vcomponents.FDRE
         port map (
       C => mclk,
       CE => \bit_counter[5]_i_1_n_0\,
-      D => bit_counter(1),
-      Q => \bit_counter_reg_n_0_[1]\,
+      D => \bit_counter[1]_i_1_n_0\,
+      Q => bit_counter(1),
       R => SR(0)
     );
 \bit_counter_reg[2]\: unisim.vcomponents.FDRE
@@ -5183,8 +5237,8 @@ bclk_rising_reg: unisim.vcomponents.FDRE
         port map (
       C => mclk,
       CE => \bit_counter[5]_i_1_n_0\,
-      D => bit_counter(2),
-      Q => \bit_counter_reg_n_0_[2]\,
+      D => \bit_counter[2]_i_1_n_0\,
+      Q => bit_counter(2),
       R => SR(0)
     );
 \bit_counter_reg[3]\: unisim.vcomponents.FDRE
@@ -5194,8 +5248,8 @@ bclk_rising_reg: unisim.vcomponents.FDRE
         port map (
       C => mclk,
       CE => \bit_counter[5]_i_1_n_0\,
-      D => bit_counter(3),
-      Q => \bit_counter_reg_n_0_[3]\,
+      D => \bit_counter[3]_i_1_n_0\,
+      Q => bit_counter(3),
       R => SR(0)
     );
 \bit_counter_reg[4]\: unisim.vcomponents.FDRE
@@ -5205,8 +5259,8 @@ bclk_rising_reg: unisim.vcomponents.FDRE
         port map (
       C => mclk,
       CE => \bit_counter[5]_i_1_n_0\,
-      D => bit_counter(4),
-      Q => \bit_counter_reg_n_0_[4]\,
+      D => \bit_counter[4]_i_1_n_0\,
+      Q => bit_counter(4),
       R => SR(0)
     );
 \bit_counter_reg[5]\: unisim.vcomponents.FDRE
@@ -5216,7 +5270,7 @@ bclk_rising_reg: unisim.vcomponents.FDRE
         port map (
       C => mclk,
       CE => \bit_counter[5]_i_1_n_0\,
-      D => bit_counter(5),
+      D => \bit_counter[5]_i_2_n_0\,
       Q => \^bit_counter_reg[5]_0\(0),
       R => SR(0)
     );
@@ -5225,13 +5279,23 @@ data_valid_i_1: unisim.vcomponents.LUT6
       INIT => X"0000800000000000"
     )
         port map (
-      I0 => \bit_counter_reg_n_0_[4]\,
-      I1 => \bit_counter_reg_n_0_[3]\,
+      I0 => bit_counter(3),
+      I1 => bit_counter(4),
       I2 => \^bit_counter_reg[5]_0\(0),
       I3 => \out\(0),
-      I4 => \rx_left_int[23]_i_2_n_0\,
+      I4 => data_valid_i_2_n_0,
       I5 => bclk_rising,
       O => data_valid_i_1_n_0
+    );
+data_valid_i_2: unisim.vcomponents.LUT3
+    generic map(
+      INIT => X"FE"
+    )
+        port map (
+      I0 => bit_counter(2),
+      I1 => bit_counter(1),
+      I2 => bit_counter(0),
+      O => data_valid_i_2_n_0
     );
 data_valid_reg: unisim.vcomponents.FDRE
      port map (
@@ -5246,12 +5310,12 @@ load_next_i_1: unisim.vcomponents.LUT6
       INIT => X"0000000000000100"
     )
         port map (
-      I0 => \bit_counter_reg_n_0_[4]\,
-      I1 => \bit_counter_reg_n_0_[3]\,
+      I0 => bit_counter(4),
+      I1 => bit_counter(3),
       I2 => load_next_i_2_n_0,
       I3 => bclk_falling_reg_n_0,
       I4 => \^bit_counter_reg[5]_0\(0),
-      I5 => \bit_counter_reg_n_0_[0]\,
+      I5 => bit_counter(0),
       O => sdata_tx6_out
     );
 load_next_i_2: unisim.vcomponents.LUT2
@@ -5259,8 +5323,8 @@ load_next_i_2: unisim.vcomponents.LUT2
       INIT => X"E"
     )
         port map (
-      I0 => \bit_counter_reg_n_0_[1]\,
-      I1 => \bit_counter_reg_n_0_[2]\,
+      I0 => bit_counter(1),
+      I1 => bit_counter(2),
       O => load_next_i_2_n_0
     );
 load_next_reg: unisim.vcomponents.FDRE
@@ -5271,28 +5335,26 @@ load_next_reg: unisim.vcomponents.FDRE
       Q => load_next_reg_0(0),
       R => SR(0)
     );
-lrclk_reg_i_1: unisim.vcomponents.LUT4
+lrclk_reg_i_1: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"BF40"
+      INIT => X"FF7FFFFF00800000"
     )
         port map (
-      I0 => lrclk_reg_i_2_n_0,
-      I1 => \bclk_div_reg_n_0_[0]\,
-      I2 => \bclk_div_reg_n_0_[1]\,
-      I3 => \^lrclk_out\,
+      I0 => bit_counter(2),
+      I1 => bit_counter(0),
+      I2 => bit_counter(1),
+      I3 => lrclk_reg_i_2_n_0,
+      I4 => \bit_counter[5]_i_1_n_0\,
+      I5 => \^lrclk_out\,
       O => lrclk_reg_i_1_n_0
     );
-lrclk_reg_i_2: unisim.vcomponents.LUT6
+lrclk_reg_i_2: unisim.vcomponents.LUT2
     generic map(
-      INIT => X"7FFFFFFFFFFFFFFF"
+      INIT => X"7"
     )
         port map (
-      I0 => \^bit_counter_reg[5]_0\(0),
-      I1 => \bit_counter_reg_n_0_[3]\,
-      I2 => \bit_counter_reg_n_0_[4]\,
-      I3 => \bit_counter_reg_n_0_[2]\,
-      I4 => \bit_counter_reg_n_0_[0]\,
-      I5 => \bit_counter_reg_n_0_[1]\,
+      I0 => bit_counter(3),
+      I1 => bit_counter(4),
       O => lrclk_reg_i_2_n_0
     );
 lrclk_reg_reg: unisim.vcomponents.FDRE
@@ -5306,27 +5368,18 @@ lrclk_reg_reg: unisim.vcomponents.FDRE
       Q => \^lrclk_out\,
       R => SR(0)
     );
-\rx_left_int[23]_i_1\: unisim.vcomponents.LUT5
+\rx_left_int[23]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"00400000"
+      INIT => X"0000000100000000"
     )
         port map (
       I0 => \^bit_counter_reg[5]_0\(0),
-      I1 => \bit_counter_reg_n_0_[3]\,
-      I2 => \bit_counter_reg_n_0_[4]\,
-      I3 => \rx_left_int[23]_i_2_n_0\,
-      I4 => bclk_rising,
+      I1 => lrclk_reg_i_2_n_0,
+      I2 => bit_counter(2),
+      I3 => bit_counter(1),
+      I4 => bit_counter(0),
+      I5 => bclk_rising,
       O => \rx_left_int[23]_i_1_n_0\
-    );
-\rx_left_int[23]_i_2\: unisim.vcomponents.LUT3
-    generic map(
-      INIT => X"FE"
-    )
-        port map (
-      I0 => \bit_counter_reg_n_0_[2]\,
-      I1 => \bit_counter_reg_n_0_[1]\,
-      I2 => \bit_counter_reg_n_0_[0]\,
-      O => \rx_left_int[23]_i_2_n_0\
     );
 \rx_left_int_reg[0]\: unisim.vcomponents.FDRE
     generic map(
@@ -5592,16 +5645,17 @@ lrclk_reg_reg: unisim.vcomponents.FDRE
       Q => \rx_left_int_reg[23]_0\(9),
       R => SR(0)
     );
-\rx_right_int[23]_i_1\: unisim.vcomponents.LUT5
+\rx_right_int[23]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"40000000"
+      INIT => X"0000000400000000"
     )
         port map (
-      I0 => \rx_left_int[23]_i_2_n_0\,
-      I1 => bclk_rising,
-      I2 => \^bit_counter_reg[5]_0\(0),
-      I3 => \bit_counter_reg_n_0_[3]\,
-      I4 => \bit_counter_reg_n_0_[4]\,
+      I0 => lrclk_reg_i_2_n_0,
+      I1 => \^bit_counter_reg[5]_0\(0),
+      I2 => bit_counter(2),
+      I3 => bit_counter(1),
+      I4 => bit_counter(0),
+      I5 => bclk_rising,
       O => rx_right_int(0)
     );
 \rx_right_int_reg[0]\: unisim.vcomponents.FDRE
@@ -5873,11 +5927,11 @@ lrclk_reg_reg: unisim.vcomponents.FDRE
       INIT => X"01FFFFFE00000000"
     )
         port map (
-      I0 => \bit_counter_reg_n_0_[2]\,
-      I1 => \bit_counter_reg_n_0_[1]\,
-      I2 => \bit_counter_reg_n_0_[0]\,
-      I3 => \bit_counter_reg_n_0_[4]\,
-      I4 => \bit_counter_reg_n_0_[3]\,
+      I0 => bit_counter(2),
+      I1 => bit_counter(1),
+      I2 => bit_counter(0),
+      I3 => bit_counter(4),
+      I4 => bit_counter(3),
       I5 => bclk_rising,
       O => rx_shift(0)
     );
@@ -6185,12 +6239,12 @@ sdata_tx_i_3: unisim.vcomponents.LUT6
       INIT => X"FFFFFFFFFFFFFFEF"
     )
         port map (
-      I0 => \bit_counter_reg_n_0_[0]\,
+      I0 => bit_counter(0),
       I1 => \^bit_counter_reg[5]_0\(0),
       I2 => bclk_falling_reg_n_0,
       I3 => load_next_i_2_n_0,
-      I4 => \bit_counter_reg_n_0_[3]\,
-      I5 => \bit_counter_reg_n_0_[4]\,
+      I4 => bit_counter(3),
+      I5 => bit_counter(4),
       O => sdata_tx_i_3_n_0
     );
 sdata_tx_i_4: unisim.vcomponents.LUT6
@@ -6198,12 +6252,12 @@ sdata_tx_i_4: unisim.vcomponents.LUT6
       INIT => X"01FF0000FFFC0000"
     )
         port map (
-      I0 => \bit_counter_reg_n_0_[0]\,
-      I1 => \bit_counter_reg_n_0_[1]\,
-      I2 => \bit_counter_reg_n_0_[2]\,
-      I3 => \bit_counter_reg_n_0_[4]\,
+      I0 => bit_counter(0),
+      I1 => bit_counter(1),
+      I2 => bit_counter(2),
+      I3 => bit_counter(4),
       I4 => p_0_in,
-      I5 => \bit_counter_reg_n_0_[3]\,
+      I5 => bit_counter(3),
       O => sdata_tx_i_4_n_0
     );
 sdata_tx_reg: unisim.vcomponents.FDRE
@@ -6375,11 +6429,11 @@ sdata_tx_reg: unisim.vcomponents.FDRE
       INIT => X"01FFFFFE00000000"
     )
         port map (
-      I0 => \bit_counter_reg_n_0_[2]\,
-      I1 => \bit_counter_reg_n_0_[1]\,
-      I2 => \bit_counter_reg_n_0_[0]\,
-      I3 => \bit_counter_reg_n_0_[4]\,
-      I4 => \bit_counter_reg_n_0_[3]\,
+      I0 => bit_counter(2),
+      I1 => bit_counter(1),
+      I2 => bit_counter(0),
+      I3 => bit_counter(4),
+      I4 => bit_counter(3),
       I5 => bclk_falling_reg_n_0,
       O => \tx_shift[23]_i_1_n_0\
     );
@@ -6400,11 +6454,11 @@ sdata_tx_reg: unisim.vcomponents.FDRE
       INIT => X"FFFEFFFF"
     )
         port map (
-      I0 => \bit_counter_reg_n_0_[1]\,
-      I1 => \bit_counter_reg_n_0_[2]\,
-      I2 => \bit_counter_reg_n_0_[3]\,
-      I3 => \bit_counter_reg_n_0_[4]\,
-      I4 => \bit_counter_reg_n_0_[0]\,
+      I0 => bit_counter(1),
+      I1 => bit_counter(2),
+      I2 => bit_counter(3),
+      I3 => bit_counter(4),
+      I4 => bit_counter(0),
       O => \^bit_counter_reg[1]_0\
     );
 \tx_shift[2]_i_1\: unisim.vcomponents.LUT5
@@ -6828,12 +6882,12 @@ architecture STRUCTURE of top_AXI_I2S_0_0_AXI_I2S is
   signal CDC_Audio_Bridge_inst_n_50 : STD_LOGIC;
   signal CDC_Audio_Bridge_inst_n_51 : STD_LOGIC;
   signal CDC_Audio_Bridge_inst_n_52 : STD_LOGIC;
-  signal I2S_transceiver_inst_n_5 : STD_LOGIC;
   signal I2S_transceiver_inst_n_6 : STD_LOGIC;
   signal axi_data_valid : STD_LOGIC;
   signal axi_load_next : STD_LOGIC;
   signal axi_rx_left : STD_LOGIC_VECTOR ( 23 downto 0 );
   signal axi_rx_right : STD_LOGIC_VECTOR ( 23 downto 0 );
+  signal bit_counter : STD_LOGIC_VECTOR ( 5 to 5 );
   signal data0 : STD_LOGIC;
   signal data_valid : STD_LOGIC;
   signal i2s_tx_right : STD_LOGIC_VECTOR ( 23 downto 1 );
@@ -6935,7 +6989,7 @@ CDC_Audio_Bridge_inst: entity work.top_AXI_I2S_0_0_CDC_Audio_Bridge
       \right_latched_reg[23]\ => AXI_I2S_master_stream_v1_0_M00_AXIS_inst_n_2,
       \rst_sync_reg_reg[1]_0\(0) => CDC_Audio_Bridge_inst_n_28,
       \tx_shift_reg[1]\ => I2S_transceiver_inst_n_6,
-      \tx_shift_reg[1]_0\(0) => I2S_transceiver_inst_n_5,
+      \tx_shift_reg[1]_0\(0) => bit_counter(5),
       \valid_sync_reg_reg[0]_0\(0) => data_valid
     );
 I2S_transceiver_inst: entity work.top_AXI_I2S_0_0_i2s_transceiver
@@ -6945,7 +6999,7 @@ I2S_transceiver_inst: entity work.top_AXI_I2S_0_0_i2s_transceiver
       SR(0) => CDC_Audio_Bridge_inst_n_28,
       bclk_out => bclk_out,
       \bit_counter_reg[1]_0\ => I2S_transceiver_inst_n_6,
-      \bit_counter_reg[5]_0\(0) => I2S_transceiver_inst_n_5,
+      \bit_counter_reg[5]_0\(0) => bit_counter(5),
       data_valid_reg_0(0) => data_valid,
       load_next_reg_0(0) => load_next,
       lrclk_out => lrclk_out,
@@ -7088,7 +7142,7 @@ architecture STRUCTURE of top_AXI_I2S_0_0 is
   attribute x_interface_info of s00_axi_arprot : signal is "xilinx.com:interface:aximm:1.0 S00_AXI ARPROT";
   attribute x_interface_info of s00_axi_awaddr : signal is "xilinx.com:interface:aximm:1.0 S00_AXI AWADDR";
   attribute x_interface_mode of s00_axi_awaddr : signal is "slave S00_AXI";
-  attribute x_interface_parameter of s00_axi_awaddr : signal is "XIL_INTERFACENAME S00_AXI, WIZ_DATA_WIDTH 32, WIZ_NUM_REG 4, SUPPORTS_NARROW_BURST 0, DATA_WIDTH 32, PROTOCOL AXI4LITE, FREQ_HZ 100000000, ID_WIDTH 0, ADDR_WIDTH 4, AWUSER_WIDTH 0, ARUSER_WIDTH 0, WUSER_WIDTH 0, RUSER_WIDTH 0, BUSER_WIDTH 0, READ_WRITE_MODE READ_WRITE, HAS_BURST 0, HAS_LOCK 0, HAS_PROT 1, HAS_CACHE 0, HAS_QOS 0, HAS_REGION 0, HAS_WSTRB 1, HAS_BRESP 1, HAS_RRESP 1, NUM_READ_OUTSTANDING 1, NUM_WRITE_OUTSTANDING 1, MAX_BURST_LENGTH 1, PHASE 0.0, CLK_DOMAIN top_processing_system7_0_0_FCLK_CLK0, NUM_READ_THREADS 1, NUM_WRITE_THREADS 1, RUSER_BITS_PER_BYTE 0, WUSER_BITS_PER_BYTE 0, INSERT_VIP 0";
+  attribute x_interface_parameter of s00_axi_awaddr : signal is "XIL_INTERFACENAME S00_AXI, WIZ_DATA_WIDTH 32, WIZ_NUM_REG 4, SUPPORTS_NARROW_BURST 0, DATA_WIDTH 32, PROTOCOL AXI4LITE, FREQ_HZ 100000000, ID_WIDTH 0, ADDR_WIDTH 4, AWUSER_WIDTH 0, ARUSER_WIDTH 0, WUSER_WIDTH 0, RUSER_WIDTH 0, BUSER_WIDTH 0, READ_WRITE_MODE READ_WRITE, HAS_BURST 0, HAS_LOCK 0, HAS_PROT 1, HAS_CACHE 0, HAS_QOS 0, HAS_REGION 0, HAS_WSTRB 1, HAS_BRESP 1, HAS_RRESP 1, NUM_READ_OUTSTANDING 8, NUM_WRITE_OUTSTANDING 8, MAX_BURST_LENGTH 1, PHASE 0.0, CLK_DOMAIN top_processing_system7_0_0_FCLK_CLK0, NUM_READ_THREADS 1, NUM_WRITE_THREADS 1, RUSER_BITS_PER_BYTE 0, WUSER_BITS_PER_BYTE 0, INSERT_VIP 0";
   attribute x_interface_info of s00_axi_awprot : signal is "xilinx.com:interface:aximm:1.0 S00_AXI AWPROT";
   attribute x_interface_info of s00_axi_bresp : signal is "xilinx.com:interface:aximm:1.0 S00_AXI BRESP";
   attribute x_interface_info of s00_axi_rdata : signal is "xilinx.com:interface:aximm:1.0 S00_AXI RDATA";

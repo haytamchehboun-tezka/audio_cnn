@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
-<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Fri Nov 20 09:24:57 2026" VIVADOVERSION="2025.2">
+<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Fri Nov 27 10:43:20 2026" VIVADOVERSION="2025.2">
 
   <SYSTEMINFO ARCH="zynq" DEVICE="7z010" NAME="top" PACKAGE="clg400" SPEEDGRADE="-1"/>
 
@@ -176,8 +176,8 @@
     </PORT>
     <PORT DIR="I" NAME="SDATA_I" SIGIS="undef" SIGNAME="External_Ports_SDATA_I">
       <CONNECTIONS>
-        <CONNECTION INSTANCE="AXI_I2S_0" PORT="sdata_rx"/>
         <CONNECTION INSTANCE="system_ila_1" PORT="probe3"/>
+        <CONNECTION INSTANCE="AXI_I2S_0" PORT="sdata_rx"/>
       </CONNECTIONS>
     </PORT>
     <PORT DIR="O" NAME="SDATA_O" SIGIS="undef" SIGNAME="AXI_I2S_0_sdata_tx">
@@ -265,7 +265,7 @@
   </EXTERNALINTERFACES>
 
   <MODULES>
-    <MODULE COREREVISION="16" FULLNAME="/AXI_I2S_0" HWVERSION="1.0" INSTANCE="AXI_I2S_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="AXI_I2S" VLNV="xilinx.com:user:AXI_I2S:1.0">
+    <MODULE COREREVISION="17" FULLNAME="/AXI_I2S_0" HWVERSION="1.0" INSTANCE="AXI_I2S_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="AXI_I2S" VLNV="xilinx.com:user:AXI_I2S:1.0">
       <DOCUMENTS/>
       <ADDRESSBLOCKS>
         <ADDRESSBLOCK ACCESS="" INTERFACE="S00_AXI" NAME="S00_AXI_reg" RANGE="4096" USAGE="register"/>
@@ -543,9 +543,9 @@
           <PARAMETER NAME="ID_WIDTH" VALUE="0"/>
           <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
           <PARAMETER NAME="MAX_BURST_LENGTH" VALUE="1"/>
-          <PARAMETER NAME="NUM_READ_OUTSTANDING" VALUE="1"/>
+          <PARAMETER NAME="NUM_READ_OUTSTANDING" VALUE="8"/>
           <PARAMETER NAME="NUM_READ_THREADS" VALUE="1"/>
-          <PARAMETER NAME="NUM_WRITE_OUTSTANDING" VALUE="1"/>
+          <PARAMETER NAME="NUM_WRITE_OUTSTANDING" VALUE="8"/>
           <PARAMETER NAME="NUM_WRITE_THREADS" VALUE="1"/>
           <PARAMETER NAME="PHASE" VALUE="0.0"/>
           <PARAMETER NAME="PROTOCOL" VALUE="AXI4LITE"/>
@@ -5090,9 +5090,6 @@
             <CONNECTION INSTANCE="axi_gpio_0" PORT="s_axi_aclk"/>
             <CONNECTION INSTANCE="axi_gpio_1" PORT="s_axi_aclk"/>
             <CONNECTION INSTANCE="rst_ps7_0_100M" PORT="slowest_sync_clk"/>
-            <CONNECTION INSTANCE="AXI_I2S_0" PORT="s00_axis_aclk"/>
-            <CONNECTION INSTANCE="AXI_I2S_0" PORT="m00_axis_aclk"/>
-            <CONNECTION INSTANCE="AXI_I2S_0" PORT="s00_axi_aclk"/>
             <CONNECTION INSTANCE="axi_dma_0" PORT="s_axi_lite_aclk"/>
             <CONNECTION INSTANCE="axi_dma_0" PORT="m_axi_mm2s_aclk"/>
             <CONNECTION INSTANCE="axi_dma_0" PORT="m_axi_s2mm_aclk"/>
@@ -5102,6 +5099,9 @@
             <CONNECTION INSTANCE="processing_system7_0" PORT="S_AXI_HP0_ACLK"/>
             <CONNECTION INSTANCE="system_ila_0" PORT="clk"/>
             <CONNECTION INSTANCE="system_ila_1" PORT="clk"/>
+            <CONNECTION INSTANCE="AXI_I2S_0" PORT="s00_axis_aclk"/>
+            <CONNECTION INSTANCE="AXI_I2S_0" PORT="m00_axis_aclk"/>
+            <CONNECTION INSTANCE="AXI_I2S_0" PORT="s00_axi_aclk"/>
           </CONNECTIONS>
         </PORT>
         <PORT CLKFREQUENCY="12280701" DIR="O" NAME="FCLK_CLK1" SIGIS="clk" SIGNAME="processing_system7_0_FCLK_CLK1">
@@ -5792,13 +5792,13 @@
           <CONNECTIONS>
             <CONNECTION INSTANCE="axi_gpio_0" PORT="s_axi_aresetn"/>
             <CONNECTION INSTANCE="axi_gpio_1" PORT="s_axi_aresetn"/>
-            <CONNECTION INSTANCE="AXI_I2S_0" PORT="s00_axis_aresetn"/>
-            <CONNECTION INSTANCE="AXI_I2S_0" PORT="m00_axis_aresetn"/>
-            <CONNECTION INSTANCE="AXI_I2S_0" PORT="s00_axi_aresetn"/>
             <CONNECTION INSTANCE="axi_dma_0" PORT="axi_resetn"/>
             <CONNECTION INSTANCE="axi_smc" PORT="aresetn"/>
             <CONNECTION INSTANCE="axi_smc1" PORT="aresetn"/>
             <CONNECTION INSTANCE="system_ila_0" PORT="resetn"/>
+            <CONNECTION INSTANCE="AXI_I2S_0" PORT="s00_axis_aresetn"/>
+            <CONNECTION INSTANCE="AXI_I2S_0" PORT="m00_axis_aresetn"/>
+            <CONNECTION INSTANCE="AXI_I2S_0" PORT="s00_axi_aresetn"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="O" LEFT="0" NAME="peripheral_reset" POLARITY="ACTIVE_HIGH" RIGHT="0" SIGIS="rst"/>

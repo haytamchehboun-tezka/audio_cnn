@@ -3,12 +3,12 @@
 # SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
 # IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
 # SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
-# Start of session at: Fri Nov 20 09:31:29 2026
-# Process ID         : 18792
-# Current directory  : D:/soc_projet_blaise/SoC_project.runs/synth_1
+# Start of session at: Fri Nov 27 10:43:43 2026
+# Process ID         : 13532
+# Current directory  : D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1
 # Command line       : vivado.exe -log top_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_wrapper.tcl
-# Log file           : D:/soc_projet_blaise/SoC_project.runs/synth_1/top_wrapper.vds
-# Journal file       : D:/soc_projet_blaise/SoC_project.runs/synth_1\vivado.jou
+# Log file           : D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1/top_wrapper.vds
+# Journal file       : D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1\vivado.jou
 # Running On         : DESKTOP-825BANH
 # Platform           : Windows Server 2016 or Windows 10
 # Operating System   : 22631
@@ -17,9 +17,9 @@
 # CPU Physical cores : 4
 # CPU Logical cores  : 8
 # Host memory        : 16985 MB
-# Swap memory        : 7247 MB
-# Total Virtual      : 24233 MB
-# Available Virtual  : 11587 MB
+# Swap memory        : 4758 MB
+# Total Virtual      : 21743 MB
+# Available Virtual  : 4944 MB
 #-----------------------------------------------------------
 source top_wrapper.tcl -notrace
 WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {17-179}  -suppress '. The existing rule will be replaced.
@@ -27,145 +27,144 @@ WARNING: [Common 17-1361] You have specified a new message control rule that is 
 WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {17-179}  -suppress '. The existing rule will be replaced.
 WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {17-179}  -suppress '. The existing rule will be replaced.
 WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {17-179}  -suppress '. The existing rule will be replaced.
-create_project: Time (s): cpu = 00:00:09 ; elapsed = 00:00:06 . Memory (MB): peak = 554.770 ; gain = 221.035
+create_project: Time (s): cpu = 00:00:08 ; elapsed = 00:00:06 . Memory (MB): peak = 558.000 ; gain = 222.238
 INFO: [IP_Flow 19-234] Refreshing IP repositories
-INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/soc_projet_blaise/ip_repo/AXI_I2S_1_0'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/Projet_soc_HW_SW/soc_projet_HW/ip_repo/AXI_I2S_1_0'.
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/2025.2/Vivado/data/ip'.
-add_files: Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 679.672 ; gain = 121.902
-Command: read_checkpoint -auto_incremental -incremental D:/soc_projet_blaise/SoC_project.srcs/utils_1/imports/synth_1/top_wrapper.dcp
-INFO: [Vivado 12-5825] Read reference checkpoint from D:/soc_projet_blaise/SoC_project.srcs/utils_1/imports/synth_1/top_wrapper.dcp for incremental synthesis
+add_files: Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 683.441 ; gain = 122.465
+Command: read_checkpoint -auto_incremental -incremental D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.srcs/utils_1/imports/synth_1/top_wrapper.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.srcs/utils_1/imports/synth_1/top_wrapper.dcp for incremental synthesis
 INFO: [Vivado 12-7989] Please ensure there are no constraint changes
 Command: synth_design -top top_wrapper -part xc7z010clg400-1
 Starting synth_design
 Attempting to get a license for feature 'Synthesis' and/or device 'xc7z010'
 INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z010'
-WARNING: [Vivado_Tcl 4-1809] The reference checkpoint is from an old version of Vivado; A full resynthesis flow will be run
 INFO: [Device 21-403] Loading part xc7z010clg400-1
 INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
 WARNING: [Common 17-1361] You have specified a new message control rule that is equivalent to an existing rule with attributes ' -id {17-179}  -suppress '. The existing rule will be replaced.
-INFO: [Synth 8-7075] Helper process launched with PID 6340
+INFO: [Synth 8-7075] Helper process launched with PID 11400
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 1434.539 ; gain = 542.031
+Starting RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1439.211 ; gain = 545.129
 ---------------------------------------------------------------------------------
-INFO: [Synth 8-638] synthesizing module 'top_wrapper' [D:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/hdl/top_wrapper.vhd:53]
-INFO: [Synth 8-3491] module 'IOBUF' declared at 'D:/2025.2/Vivado/scripts/rt/data/unisim_comp.v:87566' bound to instance 'IIC_0_scl_iobuf' of component 'IOBUF' [D:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/hdl/top_wrapper.vhd:110]
+INFO: [Synth 8-638] synthesizing module 'top_wrapper' [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/hdl/top_wrapper.vhd:53]
+INFO: [Synth 8-3491] module 'IOBUF' declared at 'D:/2025.2/Vivado/scripts/rt/data/unisim_comp.v:87566' bound to instance 'IIC_0_scl_iobuf' of component 'IOBUF' [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/hdl/top_wrapper.vhd:110]
 INFO: [Synth 8-6157] synthesizing module 'IOBUF' [D:/2025.2/Vivado/scripts/rt/data/unisim_comp.v:87566]
 INFO: [Synth 8-6155] done synthesizing module 'IOBUF' (0#1) [D:/2025.2/Vivado/scripts/rt/data/unisim_comp.v:87566]
-INFO: [Synth 8-3491] module 'IOBUF' declared at 'D:/2025.2/Vivado/scripts/rt/data/unisim_comp.v:87566' bound to instance 'IIC_0_sda_iobuf' of component 'IOBUF' [D:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/hdl/top_wrapper.vhd:117]
-INFO: [Synth 8-3491] module 'top' declared at 'd:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/synth/top.vhd:15' bound to instance 'top_i' of component 'top' [D:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/hdl/top_wrapper.vhd:124]
-INFO: [Synth 8-638] synthesizing module 'top' [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/synth/top.vhd:61]
-INFO: [Synth 8-3491] module 'top_AXI_I2S_0_0' declared at 'D:/soc_projet_blaise/SoC_project.runs/synth_1/.Xil/Vivado-18792-DESKTOP-825BANH/realtime/top_AXI_I2S_0_0_stub.vhdl:6' bound to instance 'AXI_I2S_0' of component 'top_AXI_I2S_0_0' [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/synth/top.vhd:834]
-INFO: [Synth 8-638] synthesizing module 'top_AXI_I2S_0_0' [D:/soc_projet_blaise/SoC_project.runs/synth_1/.Xil/Vivado-18792-DESKTOP-825BANH/realtime/top_AXI_I2S_0_0_stub.vhdl:58]
-WARNING: [Synth 8-5640] Port 'axi_dma_tstvec' is missing in component declaration [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/synth/top.vhd:273]
-INFO: [Synth 8-3491] module 'top_axi_dma_0_0' declared at 'D:/soc_projet_blaise/SoC_project.runs/synth_1/.Xil/Vivado-18792-DESKTOP-825BANH/realtime/top_axi_dma_0_0_stub.vhdl:6' bound to instance 'axi_dma_0' of component 'top_axi_dma_0_0' [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/synth/top.vhd:877]
-INFO: [Synth 8-638] synthesizing module 'top_axi_dma_0_0' [D:/soc_projet_blaise/SoC_project.runs/synth_1/.Xil/Vivado-18792-DESKTOP-825BANH/realtime/top_axi_dma_0_0_stub.vhdl:82]
-INFO: [Synth 8-3491] module 'top_axi_gpio_0_0' declared at 'D:/soc_projet_blaise/SoC_project.runs/synth_1/.Xil/Vivado-18792-DESKTOP-825BANH/realtime/top_axi_gpio_0_0_stub.vhdl:6' bound to instance 'axi_gpio_0' of component 'top_axi_gpio_0_0' [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/synth/top.vhd:943]
-INFO: [Synth 8-638] synthesizing module 'top_axi_gpio_0_0' [D:/soc_projet_blaise/SoC_project.runs/synth_1/.Xil/Vivado-18792-DESKTOP-825BANH/realtime/top_axi_gpio_0_0_stub.vhdl:39]
-INFO: [Synth 8-3491] module 'top_axi_gpio_0_1' declared at 'D:/soc_projet_blaise/SoC_project.runs/synth_1/.Xil/Vivado-18792-DESKTOP-825BANH/realtime/top_axi_gpio_0_1_stub.vhdl:6' bound to instance 'axi_gpio_1' of component 'top_axi_gpio_0_1' [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/synth/top.vhd:967]
-INFO: [Synth 8-638] synthesizing module 'top_axi_gpio_0_1' [D:/soc_projet_blaise/SoC_project.runs/synth_1/.Xil/Vivado-18792-DESKTOP-825BANH/realtime/top_axi_gpio_0_1_stub.vhdl:38]
-INFO: [Synth 8-3491] module 'top_axi_smc_0' declared at 'D:/soc_projet_blaise/SoC_project.runs/synth_1/.Xil/Vivado-18792-DESKTOP-825BANH/realtime/top_axi_smc_0_stub.vhdl:6' bound to instance 'axi_smc' of component 'top_axi_smc_0' [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/synth/top.vhd:990]
-INFO: [Synth 8-638] synthesizing module 'top_axi_smc_0' [D:/soc_projet_blaise/SoC_project.runs/synth_1/.Xil/Vivado-18792-DESKTOP-825BANH/realtime/top_axi_smc_0_stub.vhdl:134]
-INFO: [Synth 8-3491] module 'top_axi_smc_1' declared at 'D:/soc_projet_blaise/SoC_project.runs/synth_1/.Xil/Vivado-18792-DESKTOP-825BANH/realtime/top_axi_smc_1_stub.vhdl:6' bound to instance 'axi_smc1' of component 'top_axi_smc_1' [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/synth/top.vhd:1109]
-INFO: [Synth 8-638] synthesizing module 'top_axi_smc_1' [D:/soc_projet_blaise/SoC_project.runs/synth_1/.Xil/Vivado-18792-DESKTOP-825BANH/realtime/top_axi_smc_1_stub.vhdl:86]
-INFO: [Synth 8-3491] module 'top_processing_system7_0_0' declared at 'D:/soc_projet_blaise/SoC_project.runs/synth_1/.Xil/Vivado-18792-DESKTOP-825BANH/realtime/top_processing_system7_0_0_stub.vhdl:6' bound to instance 'processing_system7_0' of component 'top_processing_system7_0_0' [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/synth/top.vhd:1181]
-INFO: [Synth 8-638] synthesizing module 'top_processing_system7_0_0' [D:/soc_projet_blaise/SoC_project.runs/synth_1/.Xil/Vivado-18792-DESKTOP-825BANH/realtime/top_processing_system7_0_0_stub.vhdl:132]
-INFO: [Synth 8-3491] module 'top_rst_ps7_0_100M_0' declared at 'D:/soc_projet_blaise/SoC_project.runs/synth_1/.Xil/Vivado-18792-DESKTOP-825BANH/realtime/top_rst_ps7_0_100M_0_stub.vhdl:6' bound to instance 'rst_ps7_0_100M' of component 'top_rst_ps7_0_100M_0' [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/synth/top.vhd:1298]
-INFO: [Synth 8-638] synthesizing module 'top_rst_ps7_0_100M_0' [D:/soc_projet_blaise/SoC_project.runs/synth_1/.Xil/Vivado-18792-DESKTOP-825BANH/realtime/top_rst_ps7_0_100M_0_stub.vhdl:28]
-INFO: [Synth 8-3491] module 'top_system_ila_0_0' declared at 'D:/soc_projet_blaise/SoC_project.runs/synth_1/.Xil/Vivado-18792-DESKTOP-825BANH/realtime/top_system_ila_0_0_stub.vhdl:6' bound to instance 'system_ila_0' of component 'top_system_ila_0_0' [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/synth/top.vhd:1311]
-INFO: [Synth 8-638] synthesizing module 'top_system_ila_0_0' [D:/soc_projet_blaise/SoC_project.runs/synth_1/.Xil/Vivado-18792-DESKTOP-825BANH/realtime/top_system_ila_0_0_stub.vhdl:25]
-INFO: [Synth 8-3491] module 'top_system_ila_0_1' declared at 'D:/soc_projet_blaise/SoC_project.runs/synth_1/.Xil/Vivado-18792-DESKTOP-825BANH/realtime/top_system_ila_0_1_stub.vhdl:6' bound to instance 'system_ila_1' of component 'top_system_ila_0_1' [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/synth/top.vhd:1321]
-INFO: [Synth 8-638] synthesizing module 'top_system_ila_0_1' [D:/soc_projet_blaise/SoC_project.runs/synth_1/.Xil/Vivado-18792-DESKTOP-825BANH/realtime/top_system_ila_0_1_stub.vhdl:23]
-INFO: [Synth 8-256] done synthesizing module 'top' (0#1) [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/synth/top.vhd:61]
-INFO: [Synth 8-256] done synthesizing module 'top_wrapper' (0#1) [D:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/hdl/top_wrapper.vhd:53]
+INFO: [Synth 8-3491] module 'IOBUF' declared at 'D:/2025.2/Vivado/scripts/rt/data/unisim_comp.v:87566' bound to instance 'IIC_0_sda_iobuf' of component 'IOBUF' [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/hdl/top_wrapper.vhd:117]
+INFO: [Synth 8-3491] module 'top' declared at 'd:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/synth/top.vhd:15' bound to instance 'top_i' of component 'top' [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/hdl/top_wrapper.vhd:124]
+INFO: [Synth 8-638] synthesizing module 'top' [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/synth/top.vhd:61]
+INFO: [Synth 8-3491] module 'top_AXI_I2S_0_0' declared at 'D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1/.Xil/Vivado-13532-DESKTOP-825BANH/realtime/top_AXI_I2S_0_0_stub.vhdl:6' bound to instance 'AXI_I2S_0' of component 'top_AXI_I2S_0_0' [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/synth/top.vhd:834]
+INFO: [Synth 8-638] synthesizing module 'top_AXI_I2S_0_0' [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1/.Xil/Vivado-13532-DESKTOP-825BANH/realtime/top_AXI_I2S_0_0_stub.vhdl:58]
+WARNING: [Synth 8-5640] Port 'axi_dma_tstvec' is missing in component declaration [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/synth/top.vhd:273]
+INFO: [Synth 8-3491] module 'top_axi_dma_0_0' declared at 'D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1/.Xil/Vivado-13532-DESKTOP-825BANH/realtime/top_axi_dma_0_0_stub.vhdl:6' bound to instance 'axi_dma_0' of component 'top_axi_dma_0_0' [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/synth/top.vhd:877]
+INFO: [Synth 8-638] synthesizing module 'top_axi_dma_0_0' [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1/.Xil/Vivado-13532-DESKTOP-825BANH/realtime/top_axi_dma_0_0_stub.vhdl:82]
+INFO: [Synth 8-3491] module 'top_axi_gpio_0_0' declared at 'D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1/.Xil/Vivado-13532-DESKTOP-825BANH/realtime/top_axi_gpio_0_0_stub.vhdl:6' bound to instance 'axi_gpio_0' of component 'top_axi_gpio_0_0' [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/synth/top.vhd:943]
+INFO: [Synth 8-638] synthesizing module 'top_axi_gpio_0_0' [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1/.Xil/Vivado-13532-DESKTOP-825BANH/realtime/top_axi_gpio_0_0_stub.vhdl:39]
+INFO: [Synth 8-3491] module 'top_axi_gpio_0_1' declared at 'D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1/.Xil/Vivado-13532-DESKTOP-825BANH/realtime/top_axi_gpio_0_1_stub.vhdl:6' bound to instance 'axi_gpio_1' of component 'top_axi_gpio_0_1' [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/synth/top.vhd:967]
+INFO: [Synth 8-638] synthesizing module 'top_axi_gpio_0_1' [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1/.Xil/Vivado-13532-DESKTOP-825BANH/realtime/top_axi_gpio_0_1_stub.vhdl:38]
+INFO: [Synth 8-3491] module 'top_axi_smc_0' declared at 'D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1/.Xil/Vivado-13532-DESKTOP-825BANH/realtime/top_axi_smc_0_stub.vhdl:6' bound to instance 'axi_smc' of component 'top_axi_smc_0' [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/synth/top.vhd:990]
+INFO: [Synth 8-638] synthesizing module 'top_axi_smc_0' [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1/.Xil/Vivado-13532-DESKTOP-825BANH/realtime/top_axi_smc_0_stub.vhdl:134]
+INFO: [Synth 8-3491] module 'top_axi_smc_1' declared at 'D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1/.Xil/Vivado-13532-DESKTOP-825BANH/realtime/top_axi_smc_1_stub.vhdl:6' bound to instance 'axi_smc1' of component 'top_axi_smc_1' [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/synth/top.vhd:1109]
+INFO: [Synth 8-638] synthesizing module 'top_axi_smc_1' [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1/.Xil/Vivado-13532-DESKTOP-825BANH/realtime/top_axi_smc_1_stub.vhdl:86]
+INFO: [Synth 8-3491] module 'top_processing_system7_0_0' declared at 'D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1/.Xil/Vivado-13532-DESKTOP-825BANH/realtime/top_processing_system7_0_0_stub.vhdl:6' bound to instance 'processing_system7_0' of component 'top_processing_system7_0_0' [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/synth/top.vhd:1181]
+INFO: [Synth 8-638] synthesizing module 'top_processing_system7_0_0' [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1/.Xil/Vivado-13532-DESKTOP-825BANH/realtime/top_processing_system7_0_0_stub.vhdl:132]
+INFO: [Synth 8-3491] module 'top_rst_ps7_0_100M_0' declared at 'D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1/.Xil/Vivado-13532-DESKTOP-825BANH/realtime/top_rst_ps7_0_100M_0_stub.vhdl:6' bound to instance 'rst_ps7_0_100M' of component 'top_rst_ps7_0_100M_0' [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/synth/top.vhd:1298]
+INFO: [Synth 8-638] synthesizing module 'top_rst_ps7_0_100M_0' [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1/.Xil/Vivado-13532-DESKTOP-825BANH/realtime/top_rst_ps7_0_100M_0_stub.vhdl:28]
+INFO: [Synth 8-3491] module 'top_system_ila_0_0' declared at 'D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1/.Xil/Vivado-13532-DESKTOP-825BANH/realtime/top_system_ila_0_0_stub.vhdl:6' bound to instance 'system_ila_0' of component 'top_system_ila_0_0' [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/synth/top.vhd:1311]
+INFO: [Synth 8-638] synthesizing module 'top_system_ila_0_0' [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1/.Xil/Vivado-13532-DESKTOP-825BANH/realtime/top_system_ila_0_0_stub.vhdl:25]
+INFO: [Synth 8-3491] module 'top_system_ila_0_1' declared at 'D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1/.Xil/Vivado-13532-DESKTOP-825BANH/realtime/top_system_ila_0_1_stub.vhdl:6' bound to instance 'system_ila_1' of component 'top_system_ila_0_1' [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/synth/top.vhd:1321]
+INFO: [Synth 8-638] synthesizing module 'top_system_ila_0_1' [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1/.Xil/Vivado-13532-DESKTOP-825BANH/realtime/top_system_ila_0_1_stub.vhdl:23]
+INFO: [Synth 8-256] done synthesizing module 'top' (0#1) [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/synth/top.vhd:61]
+INFO: [Synth 8-256] done synthesizing module 'top_wrapper' (0#1) [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/hdl/top_wrapper.vhd:53]
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 1572.984 ; gain = 680.477
+Finished RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1577.156 ; gain = 683.074
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 1572.984 ; gain = 680.477
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 1577.156 ; gain = 683.074
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 1572.984 ; gain = 680.477
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 1577.156 ; gain = 683.074
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.030 . Memory (MB): peak = 1572.984 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.019 . Memory (MB): peak = 1577.156 ; gain = 0.000
 INFO: [Netlist 29-17] Analyzing 2 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
 Initializing timing engine
-Parsing XDC File [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/ip/top_processing_system7_0_0/top_processing_system7_0_0/top_processing_system7_0_0_in_context.xdc] for cell 'top_i/processing_system7_0'
-Finished Parsing XDC File [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/ip/top_processing_system7_0_0/top_processing_system7_0_0/top_processing_system7_0_0_in_context.xdc] for cell 'top_i/processing_system7_0'
-Parsing XDC File [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/ip/top_axi_gpio_0_0/top_axi_gpio_0_0/top_axi_gpio_0_0_in_context.xdc] for cell 'top_i/axi_gpio_0'
-Finished Parsing XDC File [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/ip/top_axi_gpio_0_0/top_axi_gpio_0_0/top_axi_gpio_0_0_in_context.xdc] for cell 'top_i/axi_gpio_0'
-Parsing XDC File [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/ip/top_axi_gpio_0_1/top_axi_gpio_0_1/top_axi_gpio_0_1_in_context.xdc] for cell 'top_i/axi_gpio_1'
-Finished Parsing XDC File [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/ip/top_axi_gpio_0_1/top_axi_gpio_0_1/top_axi_gpio_0_1_in_context.xdc] for cell 'top_i/axi_gpio_1'
-Parsing XDC File [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/ip/top_AXI_I2S_0_0/top_AXI_I2S_0_0/top_AXI_I2S_0_0_in_context.xdc] for cell 'top_i/AXI_I2S_0'
-Finished Parsing XDC File [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/ip/top_AXI_I2S_0_0/top_AXI_I2S_0_0/top_AXI_I2S_0_0_in_context.xdc] for cell 'top_i/AXI_I2S_0'
-Parsing XDC File [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/ip/top_axi_dma_0_0/top_axi_dma_0_0/top_axi_dma_0_0_in_context.xdc] for cell 'top_i/axi_dma_0'
-Finished Parsing XDC File [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/ip/top_axi_dma_0_0/top_axi_dma_0_0/top_axi_dma_0_0_in_context.xdc] for cell 'top_i/axi_dma_0'
-Parsing XDC File [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/ip/top_axi_smc_0/top_axi_smc_0/top_axi_smc_0_in_context.xdc] for cell 'top_i/axi_smc'
-Finished Parsing XDC File [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/ip/top_axi_smc_0/top_axi_smc_0/top_axi_smc_0_in_context.xdc] for cell 'top_i/axi_smc'
-Parsing XDC File [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/ip/top_rst_ps7_0_100M_0/top_rst_ps7_0_100M_0/top_rst_ps7_0_100M_0_in_context.xdc] for cell 'top_i/rst_ps7_0_100M'
-Finished Parsing XDC File [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/ip/top_rst_ps7_0_100M_0/top_rst_ps7_0_100M_0/top_rst_ps7_0_100M_0_in_context.xdc] for cell 'top_i/rst_ps7_0_100M'
-Parsing XDC File [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/ip/top_system_ila_0_0/top_system_ila_0_0/top_system_ila_0_0_in_context.xdc] for cell 'top_i/system_ila_0'
-Finished Parsing XDC File [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/ip/top_system_ila_0_0/top_system_ila_0_0/top_system_ila_0_0_in_context.xdc] for cell 'top_i/system_ila_0'
-Parsing XDC File [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/ip/top_axi_smc_1/top_axi_smc_1/top_axi_smc_1_in_context.xdc] for cell 'top_i/axi_smc1'
-Finished Parsing XDC File [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/ip/top_axi_smc_1/top_axi_smc_1/top_axi_smc_1_in_context.xdc] for cell 'top_i/axi_smc1'
-Parsing XDC File [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/ip/top_system_ila_0_1/top_system_ila_0_1/top_system_ila_0_1_in_context.xdc] for cell 'top_i/system_ila_1'
-Finished Parsing XDC File [d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/ip/top_system_ila_0_1/top_system_ila_0_1/top_system_ila_0_1_in_context.xdc] for cell 'top_i/system_ila_1'
-Parsing XDC File [D:/soc_projet_blaise/SoC_project.srcs/constrs_1/imports/new/constraints.xdc]
-WARNING: [Vivado 12-627] No clocks matched 'clk_fpga_0'. [D:/soc_projet_blaise/SoC_project.srcs/constrs_1/imports/new/constraints.xdc:11]
-INFO: [Vivado 12-626] No clocks found. Please use 'create_clock' or 'create_generated_clock' command to create clocks. [D:/soc_projet_blaise/SoC_project.srcs/constrs_1/imports/new/constraints.xdc:11]
-WARNING: [Vivado 12-627] No clocks matched 'clk_fpga_1'. [D:/soc_projet_blaise/SoC_project.srcs/constrs_1/imports/new/constraints.xdc:11]
-INFO: [Vivado 12-626] No clocks found. Please use 'create_clock' or 'create_generated_clock' command to create clocks. [D:/soc_projet_blaise/SoC_project.srcs/constrs_1/imports/new/constraints.xdc:11]
-CRITICAL WARNING: [Vivado 12-4739] set_clock_groups:No valid object(s) found for '-group [get_clocks clk_fpga_0]'. [D:/soc_projet_blaise/SoC_project.srcs/constrs_1/imports/new/constraints.xdc:11]
+Parsing XDC File [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/ip/top_processing_system7_0_0/top_processing_system7_0_0/top_processing_system7_0_0_in_context.xdc] for cell 'top_i/processing_system7_0'
+Finished Parsing XDC File [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/ip/top_processing_system7_0_0/top_processing_system7_0_0/top_processing_system7_0_0_in_context.xdc] for cell 'top_i/processing_system7_0'
+Parsing XDC File [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/ip/top_axi_gpio_0_0/top_axi_gpio_0_0/top_axi_gpio_0_0_in_context.xdc] for cell 'top_i/axi_gpio_0'
+Finished Parsing XDC File [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/ip/top_axi_gpio_0_0/top_axi_gpio_0_0/top_axi_gpio_0_0_in_context.xdc] for cell 'top_i/axi_gpio_0'
+Parsing XDC File [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/ip/top_axi_gpio_0_1/top_axi_gpio_0_1/top_axi_gpio_0_1_in_context.xdc] for cell 'top_i/axi_gpio_1'
+Finished Parsing XDC File [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/ip/top_axi_gpio_0_1/top_axi_gpio_0_1/top_axi_gpio_0_1_in_context.xdc] for cell 'top_i/axi_gpio_1'
+Parsing XDC File [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/ip/top_AXI_I2S_0_0/top_AXI_I2S_0_0/top_AXI_I2S_0_0_in_context.xdc] for cell 'top_i/AXI_I2S_0'
+Finished Parsing XDC File [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/ip/top_AXI_I2S_0_0/top_AXI_I2S_0_0/top_AXI_I2S_0_0_in_context.xdc] for cell 'top_i/AXI_I2S_0'
+Parsing XDC File [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/ip/top_axi_dma_0_0/top_axi_dma_0_0/top_axi_dma_0_0_in_context.xdc] for cell 'top_i/axi_dma_0'
+Finished Parsing XDC File [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/ip/top_axi_dma_0_0/top_axi_dma_0_0/top_axi_dma_0_0_in_context.xdc] for cell 'top_i/axi_dma_0'
+Parsing XDC File [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/ip/top_axi_smc_0/top_axi_smc_0/top_axi_smc_0_in_context.xdc] for cell 'top_i/axi_smc'
+Finished Parsing XDC File [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/ip/top_axi_smc_0/top_axi_smc_0/top_axi_smc_0_in_context.xdc] for cell 'top_i/axi_smc'
+Parsing XDC File [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/ip/top_rst_ps7_0_100M_0/top_rst_ps7_0_100M_0/top_rst_ps7_0_100M_0_in_context.xdc] for cell 'top_i/rst_ps7_0_100M'
+Finished Parsing XDC File [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/ip/top_rst_ps7_0_100M_0/top_rst_ps7_0_100M_0/top_rst_ps7_0_100M_0_in_context.xdc] for cell 'top_i/rst_ps7_0_100M'
+Parsing XDC File [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/ip/top_system_ila_0_0/top_system_ila_0_0/top_system_ila_0_0_in_context.xdc] for cell 'top_i/system_ila_0'
+Finished Parsing XDC File [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/ip/top_system_ila_0_0/top_system_ila_0_0/top_system_ila_0_0_in_context.xdc] for cell 'top_i/system_ila_0'
+Parsing XDC File [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/ip/top_axi_smc_1/top_axi_smc_1/top_axi_smc_1_in_context.xdc] for cell 'top_i/axi_smc1'
+Finished Parsing XDC File [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/ip/top_axi_smc_1/top_axi_smc_1/top_axi_smc_1_in_context.xdc] for cell 'top_i/axi_smc1'
+Parsing XDC File [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/ip/top_system_ila_0_1/top_system_ila_0_1/top_system_ila_0_1_in_context.xdc] for cell 'top_i/system_ila_1'
+Finished Parsing XDC File [d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/ip/top_system_ila_0_1/top_system_ila_0_1/top_system_ila_0_1_in_context.xdc] for cell 'top_i/system_ila_1'
+Parsing XDC File [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.srcs/constrs_1/imports/new/constraints.xdc]
+WARNING: [Vivado 12-627] No clocks matched 'clk_fpga_0'. [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.srcs/constrs_1/imports/new/constraints.xdc:11]
+INFO: [Vivado 12-626] No clocks found. Please use 'create_clock' or 'create_generated_clock' command to create clocks. [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.srcs/constrs_1/imports/new/constraints.xdc:11]
+WARNING: [Vivado 12-627] No clocks matched 'clk_fpga_1'. [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.srcs/constrs_1/imports/new/constraints.xdc:11]
+INFO: [Vivado 12-626] No clocks found. Please use 'create_clock' or 'create_generated_clock' command to create clocks. [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.srcs/constrs_1/imports/new/constraints.xdc:11]
+CRITICAL WARNING: [Vivado 12-4739] set_clock_groups:No valid object(s) found for '-group [get_clocks clk_fpga_0]'. [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.srcs/constrs_1/imports/new/constraints.xdc:11]
 Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
-CRITICAL WARNING: [Vivado 12-4739] set_clock_groups:No valid object(s) found for '-group '. [D:/soc_projet_blaise/SoC_project.srcs/constrs_1/imports/new/constraints.xdc:11]
+CRITICAL WARNING: [Vivado 12-4739] set_clock_groups:No valid object(s) found for '-group '. [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.srcs/constrs_1/imports/new/constraints.xdc:11]
 Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
-CRITICAL WARNING: [Vivado 12-4739] set_clock_groups:No valid object(s) found for '-group [get_clocks clk_fpga_1]'. [D:/soc_projet_blaise/SoC_project.srcs/constrs_1/imports/new/constraints.xdc:11]
+CRITICAL WARNING: [Vivado 12-4739] set_clock_groups:No valid object(s) found for '-group [get_clocks clk_fpga_1]'. [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.srcs/constrs_1/imports/new/constraints.xdc:11]
 Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
-CRITICAL WARNING: [Vivado 12-4739] set_clock_groups:No valid object(s) found for '-group '. [D:/soc_projet_blaise/SoC_project.srcs/constrs_1/imports/new/constraints.xdc:11]
+CRITICAL WARNING: [Vivado 12-4739] set_clock_groups:No valid object(s) found for '-group '. [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.srcs/constrs_1/imports/new/constraints.xdc:11]
 Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
-Finished Parsing XDC File [D:/soc_projet_blaise/SoC_project.srcs/constrs_1/imports/new/constraints.xdc]
-WARNING: [Project 1-498] One or more constraints failed evaluation while reading constraint file [D:/soc_projet_blaise/SoC_project.srcs/constrs_1/imports/new/constraints.xdc] and the design contains unresolved black boxes. These constraints will be read post-synthesis (as long as their source constraint file is marked as used_in_implementation) and should be applied correctly then. You should review the constraints listed in the file [.Xil/top_wrapper_propImpl.xdc] and check the run log file to verify that these constraints were correctly applied.
-INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/soc_projet_blaise/SoC_project.srcs/constrs_1/imports/new/constraints.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_wrapper_propImpl.xdc].
+Finished Parsing XDC File [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.srcs/constrs_1/imports/new/constraints.xdc]
+WARNING: [Project 1-498] One or more constraints failed evaluation while reading constraint file [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.srcs/constrs_1/imports/new/constraints.xdc] and the design contains unresolved black boxes. These constraints will be read post-synthesis (as long as their source constraint file is marked as used_in_implementation) and should be applied correctly then. You should review the constraints listed in the file [.Xil/top_wrapper_propImpl.xdc] and check the run log file to verify that these constraints were correctly applied.
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.srcs/constrs_1/imports/new/constraints.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_wrapper_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/top_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
-Parsing XDC File [D:/soc_projet_blaise/SoC_project.runs/synth_1/dont_touch.xdc]
-Finished Parsing XDC File [D:/soc_projet_blaise/SoC_project.runs/synth_1/dont_touch.xdc]
+Parsing XDC File [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1/dont_touch.xdc]
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1572.984 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1577.156 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 2 instances were transformed.
   IOBUF => IOBUF (IBUF, OBUFT): 2 instances
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.026 . Memory (MB): peak = 1572.984 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.016 . Memory (MB): peak = 1577.156 ; gain = 0.000
 INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:27 ; elapsed = 00:00:33 . Memory (MB): peak = 1572.984 ; gain = 680.477
+Finished Constraint Validation : Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 1577.156 ; gain = 683.074
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7z010clg400-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:27 ; elapsed = 00:00:33 . Memory (MB): peak = 1572.984 ; gain = 680.477
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 1577.156 ; gain = 683.074
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:28 ; elapsed = 00:00:34 . Memory (MB): peak = 1572.984 ; gain = 680.477
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 1577.156 ; gain = 683.074
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:28 ; elapsed = 00:00:35 . Memory (MB): peak = 1572.984 ; gain = 680.477
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 1577.156 ; gain = 683.074
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
@@ -187,25 +186,25 @@ Finished Part Resource Summary
 Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:32 ; elapsed = 00:00:39 . Memory (MB): peak = 1576.883 ; gain = 684.375
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:21 ; elapsed = 00:00:25 . Memory (MB): peak = 1577.156 ; gain = 683.074
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:42 ; elapsed = 00:00:51 . Memory (MB): peak = 1744.199 ; gain = 851.691
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:28 ; elapsed = 00:00:32 . Memory (MB): peak = 1744.469 ; gain = 850.387
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:42 ; elapsed = 00:00:51 . Memory (MB): peak = 1744.613 ; gain = 852.105
+Finished Timing Optimization : Time (s): cpu = 00:00:28 ; elapsed = 00:00:32 . Memory (MB): peak = 1744.914 ; gain = 850.832
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:43 ; elapsed = 00:00:51 . Memory (MB): peak = 1755.184 ; gain = 862.676
+Finished Technology Mapping : Time (s): cpu = 00:00:28 ; elapsed = 00:00:32 . Memory (MB): peak = 1755.266 ; gain = 861.184
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -223,37 +222,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:51 ; elapsed = 00:01:00 . Memory (MB): peak = 2004.129 ; gain = 1111.621
+Finished IO Insertion : Time (s): cpu = 00:00:33 ; elapsed = 00:00:38 . Memory (MB): peak = 2003.996 ; gain = 1109.914
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:51 ; elapsed = 00:01:00 . Memory (MB): peak = 2004.129 ; gain = 1111.621
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:33 ; elapsed = 00:00:38 . Memory (MB): peak = 2003.996 ; gain = 1109.914
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:51 ; elapsed = 00:01:00 . Memory (MB): peak = 2004.129 ; gain = 1111.621
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:33 ; elapsed = 00:00:38 . Memory (MB): peak = 2003.996 ; gain = 1109.914
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:51 ; elapsed = 00:01:00 . Memory (MB): peak = 2004.129 ; gain = 1111.621
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:33 ; elapsed = 00:00:38 . Memory (MB): peak = 2003.996 ; gain = 1109.914
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:51 ; elapsed = 00:01:00 . Memory (MB): peak = 2004.129 ; gain = 1111.621
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:33 ; elapsed = 00:00:38 . Memory (MB): peak = 2003.996 ; gain = 1109.914
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:51 ; elapsed = 00:01:00 . Memory (MB): peak = 2004.129 ; gain = 1111.621
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:33 ; elapsed = 00:00:38 . Memory (MB): peak = 2003.996 ; gain = 1109.914
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -294,29 +293,29 @@ Report Cell Usage:
 |13    |OBUF                            |    10|
 +------+--------------------------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:51 ; elapsed = 00:01:01 . Memory (MB): peak = 2004.129 ; gain = 1111.621
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:33 ; elapsed = 00:00:38 . Memory (MB): peak = 2003.996 ; gain = 1109.914
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:35 ; elapsed = 00:00:56 . Memory (MB): peak = 2004.129 ; gain = 1111.621
-Synthesis Optimization Complete : Time (s): cpu = 00:00:51 ; elapsed = 00:01:01 . Memory (MB): peak = 2004.129 ; gain = 1111.621
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:21 ; elapsed = 00:00:35 . Memory (MB): peak = 2003.996 ; gain = 1109.914
+Synthesis Optimization Complete : Time (s): cpu = 00:00:33 ; elapsed = 00:00:38 . Memory (MB): peak = 2003.996 ; gain = 1109.914
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.031 . Memory (MB): peak = 2004.129 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.019 . Memory (MB): peak = 2003.996 ; gain = 0.000
 INFO: [Netlist 29-17] Analyzing 2 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2016.871 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2009.023 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 2 instances were transformed.
   IOBUF => IOBUF (IBUF, OBUFT): 2 instances
 
 Synth Design complete | Checksum: f466bdb6
 INFO: [Common 17-83] Releasing license: Synthesis
-57 Infos, 11 Warnings, 4 Critical Warnings and 0 Errors encountered.
+57 Infos, 10 Warnings, 4 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:57 ; elapsed = 00:01:11 . Memory (MB): peak = 2016.871 ; gain = 1326.254
+synth_design: Time (s): cpu = 00:00:37 ; elapsed = 00:00:46 . Memory (MB): peak = 2009.023 ; gain = 1315.602
 INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2016.871 ; gain = 0.000
-INFO: [Common 17-1381] The checkpoint 'D:/soc_projet_blaise/SoC_project.runs/synth_1/top_wrapper.dcp' has been generated.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2009.023 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/synth_1/top_wrapper.dcp' has been generated.
 INFO: [Vivado 12-24828] Executing command : report_utilization -file top_wrapper_utilization_synth.rpt -pb top_wrapper_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Fri Nov 20 09:33:04 2026...
+INFO: [Common 17-206] Exiting Vivado at Fri Nov 27 10:44:52 2026...

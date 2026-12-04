@@ -2,10 +2,10 @@
 // Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
-// Date        : Fri Nov 20 09:26:59 2026
+// Date        : Fri Nov 27 10:41:12 2026
 // Host        : DESKTOP-825BANH running 64-bit major release  (build 9200)
 // Command     : write_verilog -force -mode funcsim
-//               d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/ip/top_AXI_I2S_0_0/top_AXI_I2S_0_0_sim_netlist.v
+//               d:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.gen/sources_1/bd/top/ip/top_AXI_I2S_0_0/top_AXI_I2S_0_0_sim_netlist.v
 // Design      : top_AXI_I2S_0_0
 // Purpose     : This verilog netlist is a functional simulation representation of the design and should not be modified
 //               or synthesized. This netlist cannot be used for SDF annotated simulation.
@@ -77,7 +77,7 @@ module top_AXI_I2S_0_0
   (* x_interface_info = "xilinx.com:interface:axis:1.0 M00_AXIS TREADY" *) input m00_axis_tready;
   (* x_interface_info = "xilinx.com:signal:clock:1.0 S00_AXI_CLK CLK" *) (* x_interface_mode = "slave S00_AXI_CLK" *) (* x_interface_parameter = "XIL_INTERFACENAME S00_AXI_CLK, ASSOCIATED_BUSIF S00_AXI, ASSOCIATED_RESET s00_axi_aresetn, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN top_processing_system7_0_0_FCLK_CLK0, INSERT_VIP 0" *) input s00_axi_aclk;
   (* x_interface_info = "xilinx.com:signal:reset:1.0 S00_AXI_RST RST" *) (* x_interface_mode = "slave S00_AXI_RST" *) (* x_interface_parameter = "XIL_INTERFACENAME S00_AXI_RST, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input s00_axi_aresetn;
-  (* x_interface_info = "xilinx.com:interface:aximm:1.0 S00_AXI AWADDR" *) (* x_interface_mode = "slave S00_AXI" *) (* x_interface_parameter = "XIL_INTERFACENAME S00_AXI, WIZ_DATA_WIDTH 32, WIZ_NUM_REG 4, SUPPORTS_NARROW_BURST 0, DATA_WIDTH 32, PROTOCOL AXI4LITE, FREQ_HZ 100000000, ID_WIDTH 0, ADDR_WIDTH 4, AWUSER_WIDTH 0, ARUSER_WIDTH 0, WUSER_WIDTH 0, RUSER_WIDTH 0, BUSER_WIDTH 0, READ_WRITE_MODE READ_WRITE, HAS_BURST 0, HAS_LOCK 0, HAS_PROT 1, HAS_CACHE 0, HAS_QOS 0, HAS_REGION 0, HAS_WSTRB 1, HAS_BRESP 1, HAS_RRESP 1, NUM_READ_OUTSTANDING 1, NUM_WRITE_OUTSTANDING 1, MAX_BURST_LENGTH 1, PHASE 0.0, CLK_DOMAIN top_processing_system7_0_0_FCLK_CLK0, NUM_READ_THREADS 1, NUM_WRITE_THREADS 1, RUSER_BITS_PER_BYTE 0, WUSER_BITS_PER_BYTE 0, INSERT_VIP 0" *) input [3:0]s00_axi_awaddr;
+  (* x_interface_info = "xilinx.com:interface:aximm:1.0 S00_AXI AWADDR" *) (* x_interface_mode = "slave S00_AXI" *) (* x_interface_parameter = "XIL_INTERFACENAME S00_AXI, WIZ_DATA_WIDTH 32, WIZ_NUM_REG 4, SUPPORTS_NARROW_BURST 0, DATA_WIDTH 32, PROTOCOL AXI4LITE, FREQ_HZ 100000000, ID_WIDTH 0, ADDR_WIDTH 4, AWUSER_WIDTH 0, ARUSER_WIDTH 0, WUSER_WIDTH 0, RUSER_WIDTH 0, BUSER_WIDTH 0, READ_WRITE_MODE READ_WRITE, HAS_BURST 0, HAS_LOCK 0, HAS_PROT 1, HAS_CACHE 0, HAS_QOS 0, HAS_REGION 0, HAS_WSTRB 1, HAS_BRESP 1, HAS_RRESP 1, NUM_READ_OUTSTANDING 8, NUM_WRITE_OUTSTANDING 8, MAX_BURST_LENGTH 1, PHASE 0.0, CLK_DOMAIN top_processing_system7_0_0_FCLK_CLK0, NUM_READ_THREADS 1, NUM_WRITE_THREADS 1, RUSER_BITS_PER_BYTE 0, WUSER_BITS_PER_BYTE 0, INSERT_VIP 0" *) input [3:0]s00_axi_awaddr;
   (* x_interface_info = "xilinx.com:interface:aximm:1.0 S00_AXI AWPROT" *) input [2:0]s00_axi_awprot;
   (* x_interface_info = "xilinx.com:interface:aximm:1.0 S00_AXI AWVALID" *) input s00_axi_awvalid;
   (* x_interface_info = "xilinx.com:interface:aximm:1.0 S00_AXI AWREADY" *) output s00_axi_awready;
@@ -286,7 +286,6 @@ module top_AXI_I2S_0_0_AXI_I2S
   wire CDC_Audio_Bridge_inst_n_50;
   wire CDC_Audio_Bridge_inst_n_51;
   wire CDC_Audio_Bridge_inst_n_52;
-  wire I2S_transceiver_inst_n_5;
   wire I2S_transceiver_inst_n_6;
   wire axi_arready_reg;
   wire axi_awready_reg;
@@ -298,6 +297,7 @@ module top_AXI_I2S_0_0_AXI_I2S
   wire axis_tready_reg_reg;
   wire axis_tvalid_reg_reg;
   wire bclk_out;
+  wire [5:5]bit_counter;
   wire data0;
   wire data_valid;
   wire [23:1]i2s_tx_right;
@@ -397,7 +397,7 @@ module top_AXI_I2S_0_0_AXI_I2S
         .\right_latched_reg[23] (AXI_I2S_master_stream_v1_0_M00_AXIS_inst_n_2),
         .\rst_sync_reg_reg[1]_0 (CDC_Audio_Bridge_inst_n_28),
         .\tx_shift_reg[1] (I2S_transceiver_inst_n_6),
-        .\tx_shift_reg[1]_0 (I2S_transceiver_inst_n_5),
+        .\tx_shift_reg[1]_0 (bit_counter),
         .\valid_sync_reg_reg[0]_0 (data_valid));
   top_AXI_I2S_0_0_i2s_transceiver I2S_transceiver_inst
        (.D(CDC_Audio_Bridge_inst_n_4),
@@ -405,7 +405,7 @@ module top_AXI_I2S_0_0_AXI_I2S
         .SR(CDC_Audio_Bridge_inst_n_28),
         .bclk_out(bclk_out),
         .\bit_counter_reg[1]_0 (I2S_transceiver_inst_n_6),
-        .\bit_counter_reg[5]_0 (I2S_transceiver_inst_n_5),
+        .\bit_counter_reg[5]_0 (bit_counter),
         .data_valid_reg_0(data_valid),
         .load_next_reg_0(load_next),
         .lrclk_out(lrclk_out),
@@ -4201,26 +4201,29 @@ module top_AXI_I2S_0_0_i2s_transceiver
   wire [0:0]D;
   wire [22:0]Q;
   wire [0:0]SR;
-  wire [1:1]bclk_div;
-  wire \bclk_div[0]_i_1_n_0 ;
+  wire [3:0]bclk_div;
   wire \bclk_div_reg_n_0_[0] ;
   wire \bclk_div_reg_n_0_[1] ;
+  wire \bclk_div_reg_n_0_[2] ;
+  wire \bclk_div_reg_n_0_[3] ;
+  wire bclk_falling;
   wire bclk_falling_i_1_n_0;
   wire bclk_falling_reg_n_0;
   wire bclk_out;
   wire bclk_reg_i_2_n_0;
   wire bclk_rising;
-  wire bclk_rising_i_1_n_0;
-  wire [5:0]bit_counter;
+  wire [4:0]bit_counter;
+  wire \bit_counter[0]_i_1_n_0 ;
+  wire \bit_counter[1]_i_1_n_0 ;
+  wire \bit_counter[2]_i_1_n_0 ;
+  wire \bit_counter[3]_i_1_n_0 ;
+  wire \bit_counter[4]_i_1_n_0 ;
   wire \bit_counter[5]_i_1_n_0 ;
+  wire \bit_counter[5]_i_2_n_0 ;
   wire \bit_counter_reg[1]_0 ;
   wire [0:0]\bit_counter_reg[5]_0 ;
-  wire \bit_counter_reg_n_0_[0] ;
-  wire \bit_counter_reg_n_0_[1] ;
-  wire \bit_counter_reg_n_0_[2] ;
-  wire \bit_counter_reg_n_0_[3] ;
-  wire \bit_counter_reg_n_0_[4] ;
   wire data_valid_i_1_n_0;
+  wire data_valid_i_2_n_0;
   wire [0:0]data_valid_reg_0;
   wire load_next_i_2_n_0;
   wire [0:0]load_next_reg_0;
@@ -4232,7 +4235,6 @@ module top_AXI_I2S_0_0_i2s_transceiver
   wire p_0_in;
   wire [23:0]p_1_in;
   wire \rx_left_int[23]_i_1_n_0 ;
-  wire \rx_left_int[23]_i_2_n_0 ;
   wire [23:0]\rx_left_int_reg[23]_0 ;
   wire [0:0]rx_right_int;
   wire [23:0]\rx_right_int_reg[23]_0 ;
@@ -4292,24 +4294,43 @@ module top_AXI_I2S_0_0_i2s_transceiver
   wire \tx_shift_reg_n_0_[8] ;
   wire \tx_shift_reg_n_0_[9] ;
 
+  (* SOFT_HLUTNM = "soft_lutpair8" *) 
   LUT1 #(
     .INIT(2'h1)) 
     \bclk_div[0]_i_1 
        (.I0(\bclk_div_reg_n_0_[0] ),
-        .O(\bclk_div[0]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair7" *) 
+        .O(bclk_div[0]));
+  (* SOFT_HLUTNM = "soft_lutpair8" *) 
   LUT2 #(
     .INIT(4'h6)) 
     \bclk_div[1]_i_1 
+       (.I0(\bclk_div_reg_n_0_[1] ),
+        .I1(\bclk_div_reg_n_0_[0] ),
+        .O(bclk_div[1]));
+  (* SOFT_HLUTNM = "soft_lutpair4" *) 
+  LUT4 #(
+    .INIT(16'h3F40)) 
+    \bclk_div[2]_i_1 
+       (.I0(\bclk_div_reg_n_0_[3] ),
+        .I1(\bclk_div_reg_n_0_[1] ),
+        .I2(\bclk_div_reg_n_0_[0] ),
+        .I3(\bclk_div_reg_n_0_[2] ),
+        .O(bclk_div[2]));
+  (* SOFT_HLUTNM = "soft_lutpair5" *) 
+  LUT4 #(
+    .INIT(16'h7780)) 
+    \bclk_div[3]_i_1 
        (.I0(\bclk_div_reg_n_0_[0] ),
         .I1(\bclk_div_reg_n_0_[1] ),
-        .O(bclk_div));
+        .I2(\bclk_div_reg_n_0_[2] ),
+        .I3(\bclk_div_reg_n_0_[3] ),
+        .O(bclk_div[3]));
   FDRE #(
     .INIT(1'b0)) 
     \bclk_div_reg[0] 
        (.C(mclk),
         .CE(1'b1),
-        .D(\bclk_div[0]_i_1_n_0 ),
+        .D(bclk_div[0]),
         .Q(\bclk_div_reg_n_0_[0] ),
         .R(SR));
   FDRE #(
@@ -4317,15 +4338,33 @@ module top_AXI_I2S_0_0_i2s_transceiver
     \bclk_div_reg[1] 
        (.C(mclk),
         .CE(1'b1),
-        .D(bclk_div),
+        .D(bclk_div[1]),
         .Q(\bclk_div_reg_n_0_[1] ),
         .R(SR));
-  LUT3 #(
-    .INIT(8'h80)) 
+  FDRE #(
+    .INIT(1'b0)) 
+    \bclk_div_reg[2] 
+       (.C(mclk),
+        .CE(1'b1),
+        .D(bclk_div[2]),
+        .Q(\bclk_div_reg_n_0_[2] ),
+        .R(SR));
+  FDRE #(
+    .INIT(1'b0)) 
+    \bclk_div_reg[3] 
+       (.C(mclk),
+        .CE(1'b1),
+        .D(bclk_div[3]),
+        .Q(\bclk_div_reg_n_0_[3] ),
+        .R(SR));
+  LUT5 #(
+    .INIT(32'h00800000)) 
     bclk_falling_i_1
-       (.I0(out),
+       (.I0(\bclk_div_reg_n_0_[3] ),
         .I1(\bclk_div_reg_n_0_[1] ),
         .I2(\bclk_div_reg_n_0_[0] ),
+        .I3(\bclk_div_reg_n_0_[2] ),
+        .I4(out),
         .O(bclk_falling_i_1_n_0));
   FDRE #(
     .INIT(1'b0)) 
@@ -4335,13 +4374,15 @@ module top_AXI_I2S_0_0_i2s_transceiver
         .D(bclk_falling_i_1_n_0),
         .Q(bclk_falling_reg_n_0),
         .R(1'b0));
-  (* SOFT_HLUTNM = "soft_lutpair7" *) 
-  LUT3 #(
-    .INIT(8'h74)) 
+  (* SOFT_HLUTNM = "soft_lutpair4" *) 
+  LUT5 #(
+    .INIT(32'hFF7F0010)) 
     bclk_reg_i_2
-       (.I0(\bclk_div_reg_n_0_[1] ),
-        .I1(\bclk_div_reg_n_0_[0] ),
-        .I2(bclk_out),
+       (.I0(\bclk_div_reg_n_0_[3] ),
+        .I1(\bclk_div_reg_n_0_[1] ),
+        .I2(\bclk_div_reg_n_0_[0] ),
+        .I3(\bclk_div_reg_n_0_[2] ),
+        .I4(bclk_out),
         .O(bclk_reg_i_2_n_0));
   FDRE #(
     .INIT(1'b0)) 
@@ -4352,134 +4393,145 @@ module top_AXI_I2S_0_0_i2s_transceiver
         .Q(bclk_out),
         .R(SR));
   (* SOFT_HLUTNM = "soft_lutpair5" *) 
-  LUT2 #(
-    .INIT(4'h2)) 
+  LUT4 #(
+    .INIT(16'h0004)) 
     bclk_rising_i_1
-       (.I0(\bclk_div_reg_n_0_[0] ),
-        .I1(\bclk_div_reg_n_0_[1] ),
-        .O(bclk_rising_i_1_n_0));
+       (.I0(\bclk_div_reg_n_0_[1] ),
+        .I1(\bclk_div_reg_n_0_[0] ),
+        .I2(\bclk_div_reg_n_0_[3] ),
+        .I3(\bclk_div_reg_n_0_[2] ),
+        .O(bclk_falling));
   FDRE #(
     .INIT(1'b0)) 
     bclk_rising_reg
        (.C(mclk),
         .CE(1'b1),
-        .D(bclk_rising_i_1_n_0),
+        .D(bclk_falling),
         .Q(bclk_rising),
         .R(SR));
-  (* SOFT_HLUTNM = "soft_lutpair8" *) 
   LUT1 #(
     .INIT(2'h1)) 
     \bit_counter[0]_i_1 
-       (.I0(\bit_counter_reg_n_0_[0] ),
-        .O(bit_counter[0]));
-  (* SOFT_HLUTNM = "soft_lutpair8" *) 
+       (.I0(bit_counter[0]),
+        .O(\bit_counter[0]_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair7" *) 
   LUT2 #(
     .INIT(4'h6)) 
     \bit_counter[1]_i_1 
-       (.I0(\bit_counter_reg_n_0_[1] ),
-        .I1(\bit_counter_reg_n_0_[0] ),
-        .O(bit_counter[1]));
-  (* SOFT_HLUTNM = "soft_lutpair6" *) 
+       (.I0(bit_counter[1]),
+        .I1(bit_counter[0]),
+        .O(\bit_counter[1]_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair7" *) 
   LUT3 #(
-    .INIT(8'h6A)) 
+    .INIT(8'h78)) 
     \bit_counter[2]_i_1 
-       (.I0(\bit_counter_reg_n_0_[2] ),
-        .I1(\bit_counter_reg_n_0_[0] ),
-        .I2(\bit_counter_reg_n_0_[1] ),
-        .O(bit_counter[2]));
-  (* SOFT_HLUTNM = "soft_lutpair4" *) 
+       (.I0(bit_counter[1]),
+        .I1(bit_counter[0]),
+        .I2(bit_counter[2]),
+        .O(\bit_counter[2]_i_1_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair6" *) 
   LUT4 #(
-    .INIT(16'h6AAA)) 
+    .INIT(16'h7F80)) 
     \bit_counter[3]_i_1 
-       (.I0(\bit_counter_reg_n_0_[3] ),
-        .I1(\bit_counter_reg_n_0_[1] ),
-        .I2(\bit_counter_reg_n_0_[0] ),
-        .I3(\bit_counter_reg_n_0_[2] ),
-        .O(bit_counter[3]));
+       (.I0(bit_counter[2]),
+        .I1(bit_counter[0]),
+        .I2(bit_counter[1]),
+        .I3(bit_counter[3]),
+        .O(\bit_counter[3]_i_1_n_0 ));
   (* SOFT_HLUTNM = "soft_lutpair3" *) 
   LUT5 #(
-    .INIT(32'h6AAAAAAA)) 
+    .INIT(32'h7FFF8000)) 
     \bit_counter[4]_i_1 
-       (.I0(\bit_counter_reg_n_0_[4] ),
-        .I1(\bit_counter_reg_n_0_[3] ),
-        .I2(\bit_counter_reg_n_0_[2] ),
-        .I3(\bit_counter_reg_n_0_[0] ),
-        .I4(\bit_counter_reg_n_0_[1] ),
-        .O(bit_counter[4]));
-  LUT2 #(
-    .INIT(4'h8)) 
+       (.I0(bit_counter[3]),
+        .I1(bit_counter[1]),
+        .I2(bit_counter[0]),
+        .I3(bit_counter[2]),
+        .I4(bit_counter[4]),
+        .O(\bit_counter[4]_i_1_n_0 ));
+  LUT4 #(
+    .INIT(16'h4000)) 
     \bit_counter[5]_i_1 
-       (.I0(\bclk_div_reg_n_0_[0] ),
-        .I1(\bclk_div_reg_n_0_[1] ),
+       (.I0(\bclk_div_reg_n_0_[2] ),
+        .I1(\bclk_div_reg_n_0_[0] ),
+        .I2(\bclk_div_reg_n_0_[1] ),
+        .I3(\bclk_div_reg_n_0_[3] ),
         .O(\bit_counter[5]_i_1_n_0 ));
   LUT6 #(
-    .INIT(64'h6AAAAAAAAAAAAAAA)) 
+    .INIT(64'h7FFFFFFF80000000)) 
     \bit_counter[5]_i_2 
-       (.I0(\bit_counter_reg[5]_0 ),
-        .I1(\bit_counter_reg_n_0_[2] ),
-        .I2(\bit_counter_reg_n_0_[0] ),
-        .I3(\bit_counter_reg_n_0_[1] ),
-        .I4(\bit_counter_reg_n_0_[4] ),
-        .I5(\bit_counter_reg_n_0_[3] ),
-        .O(bit_counter[5]));
+       (.I0(bit_counter[3]),
+        .I1(bit_counter[4]),
+        .I2(bit_counter[1]),
+        .I3(bit_counter[0]),
+        .I4(bit_counter[2]),
+        .I5(\bit_counter_reg[5]_0 ),
+        .O(\bit_counter[5]_i_2_n_0 ));
   FDRE #(
     .INIT(1'b0)) 
     \bit_counter_reg[0] 
        (.C(mclk),
         .CE(\bit_counter[5]_i_1_n_0 ),
-        .D(bit_counter[0]),
-        .Q(\bit_counter_reg_n_0_[0] ),
+        .D(\bit_counter[0]_i_1_n_0 ),
+        .Q(bit_counter[0]),
         .R(SR));
   FDRE #(
     .INIT(1'b0)) 
     \bit_counter_reg[1] 
        (.C(mclk),
         .CE(\bit_counter[5]_i_1_n_0 ),
-        .D(bit_counter[1]),
-        .Q(\bit_counter_reg_n_0_[1] ),
+        .D(\bit_counter[1]_i_1_n_0 ),
+        .Q(bit_counter[1]),
         .R(SR));
   FDRE #(
     .INIT(1'b0)) 
     \bit_counter_reg[2] 
        (.C(mclk),
         .CE(\bit_counter[5]_i_1_n_0 ),
-        .D(bit_counter[2]),
-        .Q(\bit_counter_reg_n_0_[2] ),
+        .D(\bit_counter[2]_i_1_n_0 ),
+        .Q(bit_counter[2]),
         .R(SR));
   FDRE #(
     .INIT(1'b0)) 
     \bit_counter_reg[3] 
        (.C(mclk),
         .CE(\bit_counter[5]_i_1_n_0 ),
-        .D(bit_counter[3]),
-        .Q(\bit_counter_reg_n_0_[3] ),
+        .D(\bit_counter[3]_i_1_n_0 ),
+        .Q(bit_counter[3]),
         .R(SR));
   FDRE #(
     .INIT(1'b0)) 
     \bit_counter_reg[4] 
        (.C(mclk),
         .CE(\bit_counter[5]_i_1_n_0 ),
-        .D(bit_counter[4]),
-        .Q(\bit_counter_reg_n_0_[4] ),
+        .D(\bit_counter[4]_i_1_n_0 ),
+        .Q(bit_counter[4]),
         .R(SR));
   FDRE #(
     .INIT(1'b0)) 
     \bit_counter_reg[5] 
        (.C(mclk),
         .CE(\bit_counter[5]_i_1_n_0 ),
-        .D(bit_counter[5]),
+        .D(\bit_counter[5]_i_2_n_0 ),
         .Q(\bit_counter_reg[5]_0 ),
         .R(SR));
   LUT6 #(
     .INIT(64'h0000800000000000)) 
     data_valid_i_1
-       (.I0(\bit_counter_reg_n_0_[4] ),
-        .I1(\bit_counter_reg_n_0_[3] ),
+       (.I0(bit_counter[3]),
+        .I1(bit_counter[4]),
         .I2(\bit_counter_reg[5]_0 ),
         .I3(out),
-        .I4(\rx_left_int[23]_i_2_n_0 ),
+        .I4(data_valid_i_2_n_0),
         .I5(bclk_rising),
         .O(data_valid_i_1_n_0));
+  (* SOFT_HLUTNM = "soft_lutpair6" *) 
+  LUT3 #(
+    .INIT(8'hFE)) 
+    data_valid_i_2
+       (.I0(bit_counter[2]),
+        .I1(bit_counter[1]),
+        .I2(bit_counter[0]),
+        .O(data_valid_i_2_n_0));
   FDRE data_valid_reg
        (.C(mclk),
         .CE(1'b1),
@@ -4489,19 +4541,18 @@ module top_AXI_I2S_0_0_i2s_transceiver
   LUT6 #(
     .INIT(64'h0000000000000100)) 
     load_next_i_1
-       (.I0(\bit_counter_reg_n_0_[4] ),
-        .I1(\bit_counter_reg_n_0_[3] ),
+       (.I0(bit_counter[4]),
+        .I1(bit_counter[3]),
         .I2(load_next_i_2_n_0),
         .I3(bclk_falling_reg_n_0),
         .I4(\bit_counter_reg[5]_0 ),
-        .I5(\bit_counter_reg_n_0_[0] ),
+        .I5(bit_counter[0]),
         .O(sdata_tx6_out));
-  (* SOFT_HLUTNM = "soft_lutpair6" *) 
   LUT2 #(
     .INIT(4'hE)) 
     load_next_i_2
-       (.I0(\bit_counter_reg_n_0_[1] ),
-        .I1(\bit_counter_reg_n_0_[2] ),
+       (.I0(bit_counter[1]),
+        .I1(bit_counter[2]),
         .O(load_next_i_2_n_0));
   FDRE load_next_reg
        (.C(mclk),
@@ -4509,24 +4560,21 @@ module top_AXI_I2S_0_0_i2s_transceiver
         .D(sdata_tx6_out),
         .Q(load_next_reg_0),
         .R(SR));
-  (* SOFT_HLUTNM = "soft_lutpair5" *) 
-  LUT4 #(
-    .INIT(16'hBF40)) 
-    lrclk_reg_i_1
-       (.I0(lrclk_reg_i_2_n_0),
-        .I1(\bclk_div_reg_n_0_[0] ),
-        .I2(\bclk_div_reg_n_0_[1] ),
-        .I3(lrclk_out),
-        .O(lrclk_reg_i_1_n_0));
   LUT6 #(
-    .INIT(64'h7FFFFFFFFFFFFFFF)) 
+    .INIT(64'hFF7FFFFF00800000)) 
+    lrclk_reg_i_1
+       (.I0(bit_counter[2]),
+        .I1(bit_counter[0]),
+        .I2(bit_counter[1]),
+        .I3(lrclk_reg_i_2_n_0),
+        .I4(\bit_counter[5]_i_1_n_0 ),
+        .I5(lrclk_out),
+        .O(lrclk_reg_i_1_n_0));
+  LUT2 #(
+    .INIT(4'h7)) 
     lrclk_reg_i_2
-       (.I0(\bit_counter_reg[5]_0 ),
-        .I1(\bit_counter_reg_n_0_[3] ),
-        .I2(\bit_counter_reg_n_0_[4] ),
-        .I3(\bit_counter_reg_n_0_[2] ),
-        .I4(\bit_counter_reg_n_0_[0] ),
-        .I5(\bit_counter_reg_n_0_[1] ),
+       (.I0(bit_counter[3]),
+        .I1(bit_counter[4]),
         .O(lrclk_reg_i_2_n_0));
   FDRE #(
     .INIT(1'b0)) 
@@ -4536,23 +4584,16 @@ module top_AXI_I2S_0_0_i2s_transceiver
         .D(lrclk_reg_i_1_n_0),
         .Q(lrclk_out),
         .R(SR));
-  LUT5 #(
-    .INIT(32'h00400000)) 
+  LUT6 #(
+    .INIT(64'h0000000100000000)) 
     \rx_left_int[23]_i_1 
        (.I0(\bit_counter_reg[5]_0 ),
-        .I1(\bit_counter_reg_n_0_[3] ),
-        .I2(\bit_counter_reg_n_0_[4] ),
-        .I3(\rx_left_int[23]_i_2_n_0 ),
-        .I4(bclk_rising),
+        .I1(lrclk_reg_i_2_n_0),
+        .I2(bit_counter[2]),
+        .I3(bit_counter[1]),
+        .I4(bit_counter[0]),
+        .I5(bclk_rising),
         .O(\rx_left_int[23]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair4" *) 
-  LUT3 #(
-    .INIT(8'hFE)) 
-    \rx_left_int[23]_i_2 
-       (.I0(\bit_counter_reg_n_0_[2] ),
-        .I1(\bit_counter_reg_n_0_[1] ),
-        .I2(\bit_counter_reg_n_0_[0] ),
-        .O(\rx_left_int[23]_i_2_n_0 ));
   FDRE #(
     .INIT(1'b0)) 
     \rx_left_int_reg[0] 
@@ -4745,14 +4786,15 @@ module top_AXI_I2S_0_0_i2s_transceiver
         .D(p_1_in[9]),
         .Q(\rx_left_int_reg[23]_0 [9]),
         .R(SR));
-  LUT5 #(
-    .INIT(32'h40000000)) 
+  LUT6 #(
+    .INIT(64'h0000000400000000)) 
     \rx_right_int[23]_i_1 
-       (.I0(\rx_left_int[23]_i_2_n_0 ),
-        .I1(bclk_rising),
-        .I2(\bit_counter_reg[5]_0 ),
-        .I3(\bit_counter_reg_n_0_[3] ),
-        .I4(\bit_counter_reg_n_0_[4] ),
+       (.I0(lrclk_reg_i_2_n_0),
+        .I1(\bit_counter_reg[5]_0 ),
+        .I2(bit_counter[2]),
+        .I3(bit_counter[1]),
+        .I4(bit_counter[0]),
+        .I5(bclk_rising),
         .O(rx_right_int));
   FDRE #(
     .INIT(1'b0)) 
@@ -4949,11 +4991,11 @@ module top_AXI_I2S_0_0_i2s_transceiver
   LUT6 #(
     .INIT(64'h01FFFFFE00000000)) 
     \rx_shift[22]_i_1 
-       (.I0(\bit_counter_reg_n_0_[2] ),
-        .I1(\bit_counter_reg_n_0_[1] ),
-        .I2(\bit_counter_reg_n_0_[0] ),
-        .I3(\bit_counter_reg_n_0_[4] ),
-        .I4(\bit_counter_reg_n_0_[3] ),
+       (.I0(bit_counter[2]),
+        .I1(bit_counter[1]),
+        .I2(bit_counter[0]),
+        .I3(bit_counter[4]),
+        .I4(bit_counter[3]),
         .I5(bclk_rising),
         .O(rx_shift));
   FDRE #(
@@ -5177,22 +5219,22 @@ module top_AXI_I2S_0_0_i2s_transceiver
   LUT6 #(
     .INIT(64'hFFFFFFFFFFFFFFEF)) 
     sdata_tx_i_3
-       (.I0(\bit_counter_reg_n_0_[0] ),
+       (.I0(bit_counter[0]),
         .I1(\bit_counter_reg[5]_0 ),
         .I2(bclk_falling_reg_n_0),
         .I3(load_next_i_2_n_0),
-        .I4(\bit_counter_reg_n_0_[3] ),
-        .I5(\bit_counter_reg_n_0_[4] ),
+        .I4(bit_counter[3]),
+        .I5(bit_counter[4]),
         .O(sdata_tx_i_3_n_0));
   LUT6 #(
     .INIT(64'h01FF0000FFFC0000)) 
     sdata_tx_i_4
-       (.I0(\bit_counter_reg_n_0_[0] ),
-        .I1(\bit_counter_reg_n_0_[1] ),
-        .I2(\bit_counter_reg_n_0_[2] ),
-        .I3(\bit_counter_reg_n_0_[4] ),
+       (.I0(bit_counter[0]),
+        .I1(bit_counter[1]),
+        .I2(bit_counter[2]),
+        .I3(bit_counter[4]),
         .I4(p_0_in),
-        .I5(\bit_counter_reg_n_0_[3] ),
+        .I5(bit_counter[3]),
         .O(sdata_tx_i_4_n_0));
   FDRE sdata_tx_reg
        (.C(mclk),
@@ -5320,11 +5362,11 @@ module top_AXI_I2S_0_0_i2s_transceiver
   LUT6 #(
     .INIT(64'h01FFFFFE00000000)) 
     \tx_shift[23]_i_1 
-       (.I0(\bit_counter_reg_n_0_[2] ),
-        .I1(\bit_counter_reg_n_0_[1] ),
-        .I2(\bit_counter_reg_n_0_[0] ),
-        .I3(\bit_counter_reg_n_0_[4] ),
-        .I4(\bit_counter_reg_n_0_[3] ),
+       (.I0(bit_counter[2]),
+        .I1(bit_counter[1]),
+        .I2(bit_counter[0]),
+        .I3(bit_counter[4]),
+        .I4(bit_counter[3]),
         .I5(bclk_falling_reg_n_0),
         .O(\tx_shift[23]_i_1_n_0 ));
   LUT5 #(
@@ -5340,11 +5382,11 @@ module top_AXI_I2S_0_0_i2s_transceiver
   LUT5 #(
     .INIT(32'hFFFEFFFF)) 
     \tx_shift[23]_i_3 
-       (.I0(\bit_counter_reg_n_0_[1] ),
-        .I1(\bit_counter_reg_n_0_[2] ),
-        .I2(\bit_counter_reg_n_0_[3] ),
-        .I3(\bit_counter_reg_n_0_[4] ),
-        .I4(\bit_counter_reg_n_0_[0] ),
+       (.I0(bit_counter[1]),
+        .I1(bit_counter[2]),
+        .I2(bit_counter[3]),
+        .I3(bit_counter[4]),
+        .I4(bit_counter[0]),
         .O(\bit_counter_reg[1]_0 ));
   LUT5 #(
     .INIT(32'hFF00E4E4)) 

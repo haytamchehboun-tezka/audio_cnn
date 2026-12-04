@@ -33,7 +33,7 @@ architecture Behavioral of i2s_transceiver is
 
     signal bclk_reg      : std_logic := '0';
     signal lrclk_reg     : std_logic := '0';
-    signal bclk_div      : integer range 0 to 3 := 0;
+    signal bclk_div      : integer range 0 to 11 := 0;
     signal bit_counter   : integer range 0 to 63 := 0;
     
     signal bclk_rising   : std_logic := '0';
@@ -82,7 +82,7 @@ begin
                     bclk_reg    <= '1';
                     bclk_rising <= '1';
                     bclk_div    <= bclk_div + 1;
-                elsif bclk_div = 3 then
+                elsif bclk_div = 11 then
                     bclk_reg     <= '0';
                     bclk_falling <= '1';
                     bclk_div     <= 0;
@@ -90,9 +90,14 @@ begin
                     if bit_counter = 63 then
                         bit_counter <= 0;
                         lrclk_reg   <= not lrclk_reg;
+                        
+                    elsif bit_counter = 31 then
+                        bit_counter <= bit_counter +1 ;
+                        lrclk_reg   <= not lrclk_reg ;
                     else
                         bit_counter <= bit_counter + 1;
                     end if;
+                    
                 else
                     bclk_div <= bclk_div + 1;
                 end if;

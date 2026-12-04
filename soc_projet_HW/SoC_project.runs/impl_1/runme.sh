@@ -25,7 +25,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='D:/soc_projet_blaise/SoC_project.runs/impl_1'
+HD_PWD='D:/Projet_soc_HW_SW/soc_projet_HW/SoC_project.runs/impl_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log

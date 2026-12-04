@@ -2,10 +2,10 @@
 -- Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
--- Date        : Fri Nov 20 09:31:24 2026
+-- Date        : Fri Nov 20 09:31:16 2026
 -- Host        : DESKTOP-825BANH running 64-bit major release  (build 9200)
--- Command     : write_vhdl -force -mode synth_stub
---               d:/soc_projet_blaise/SoC_project.gen/sources_1/bd/top/ip/top_axi_smc_1/top_axi_smc_1_stub.vhdl
+-- Command     : write_vhdl -force -mode synth_stub -rename_top top_axi_smc_1 -prefix
+--               top_axi_smc_1_ top_axi_smc_1_stub.vhdl
 -- Design      : top_axi_smc_1
 -- Purpose     : Stub declaration of top-level module interface
 -- Device      : xc7z010clg400-1

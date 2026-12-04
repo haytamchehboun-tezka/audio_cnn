@@ -670,7 +670,7 @@
       },
       "AXI_I2S_0": {
         "vlnv": "xilinx.com:user:AXI_I2S:1.0",
-        "ip_revision": "16",
+        "ip_revision": "17",
         "xci_name": "top_AXI_I2S_0_0",
         "xci_path": "ip\\top_AXI_I2S_0_0\\top_AXI_I2S_0_0.xci",
         "inst_hier_path": "AXI_I2S_0",
@@ -1211,9 +1211,6 @@
           "axi_gpio_0/s_axi_aclk",
           "axi_gpio_1/s_axi_aclk",
           "rst_ps7_0_100M/slowest_sync_clk",
-          "AXI_I2S_0/s00_axis_aclk",
-          "AXI_I2S_0/m00_axis_aclk",
-          "AXI_I2S_0/s00_axi_aclk",
           "axi_dma_0/s_axi_lite_aclk",
           "axi_dma_0/m_axi_mm2s_aclk",
           "axi_dma_0/m_axi_s2mm_aclk",
@@ -1222,7 +1219,10 @@
           "processing_system7_0/M_AXI_GP0_ACLK",
           "processing_system7_0/S_AXI_HP0_ACLK",
           "system_ila_0/clk",
-          "system_ila_1/clk"
+          "system_ila_1/clk",
+          "AXI_I2S_0/s00_axis_aclk",
+          "AXI_I2S_0/m00_axis_aclk",
+          "AXI_I2S_0/s00_axi_aclk"
         ]
       },
       "processing_system7_0_FCLK_CLK1": {
@@ -1243,20 +1243,20 @@
           "rst_ps7_0_100M/peripheral_aresetn",
           "axi_gpio_0/s_axi_aresetn",
           "axi_gpio_1/s_axi_aresetn",
-          "AXI_I2S_0/s00_axis_aresetn",
-          "AXI_I2S_0/m00_axis_aresetn",
-          "AXI_I2S_0/s00_axi_aresetn",
           "axi_dma_0/axi_resetn",
           "axi_smc/aresetn",
           "axi_smc1/aresetn",
-          "system_ila_0/resetn"
+          "system_ila_0/resetn",
+          "AXI_I2S_0/s00_axis_aresetn",
+          "AXI_I2S_0/m00_axis_aresetn",
+          "AXI_I2S_0/s00_axi_aresetn"
         ]
       },
       "xlconstant_0_dout": {
         "ports": [
           "SDATA_I",
-          "AXI_I2S_0/sdata_rx",
-          "system_ila_1/probe3"
+          "system_ila_1/probe3",
+          "AXI_I2S_0/sdata_rx"
         ]
       }
     },
